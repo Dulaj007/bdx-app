@@ -1,3 +1,94 @@
-# BDX
+<p align="center"><img src="brand/bdx-logo.png" alt="BDX" width="420"></p>
 
-Browser & Desktop eXtractor. Developed by Yasitha Dulaj.
+<p align="center"><b>Browser &amp; Desktop eXtractor</b><br>Show BDX how a job is done once. Get the steps, a map of them, and a bot that does it again.</p>
+
+<p align="center"><sub>Developed by <b>Yasitha Dulaj</b></sub></p>
+
+<p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
+
+---
+
+## What is BDX?
+
+BDX is a small window that sits beside a website or a Windows program while you work. Every click you make becomes a
+**step**: which button, which box, which screen, and how to find each one again next time.
+
+From those steps BDX can:
+
+- ▶️ **play the job back** on its own, so you can see it works;
+- 🗺️ **draw it as a flow map** you can rearrange, with "if this pops up, do that" branches;
+- 📁 **save it as a tidy folder** with plain-word instructions for a developer or an AI chat;
+- 🤖 **build the bot for you**: a small, ordinary Python project with one file per step.
+
+**It never records what you type.** Not passwords, not names, not numbers. Only *where* you typed.
+
+<p align="center">
+  <img src="docs/handbook/record-ready.png" alt="BDX ready to record" width="260">
+  &nbsp;
+  <img src="docs/handbook/capture-details.png" alt="A capture opened to show what was saved" width="260">
+  &nbsp;
+  <img src="docs/handbook/play-done.png" alt="Played back, every step ticked" width="260">
+</p>
+
+## Try it in two steps
+
+1. Download **`bdx-0.2.5-windows-full.zip`** (about 75 MB, everything inside) from the
+   [latest release](https://github.com/Dulaj007/bdx-app/releases/latest) and unzip it anywhere: your Desktop, a
+   USB stick, or a shared network folder.
+2. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
+
+BDX opens in about a second. No Python, no installing, no admin rights, no internet. Web recording is already built in
+(keep the `packs` folder next to `BDX.exe`). Your recordings go in `Documents\BDX`. A short guided tour shows you around
+the first time.
+
+**You need:** Windows 10 or 11. For websites, Microsoft Edge (it comes with Windows).
+
+**Only recording programs?** The smaller `bdx-0.2.5-windows.zip` (32 MB) is enough; for websites, run the
+command in its `commands.txt` once, or let BDX install the web pack the first time you record a website.
+
+## Which download?
+
+| Download | Size | Records and plays | Needs |
+|---|---|---|---|
+| **`bdx-0.2.5-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.5-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
+
+Both hold `commands.txt` (what to run to install the web pack) and `requirements.txt` (what it installs).
+
+## What you can do
+
+| | |
+|---|---|
+| 🔴 **Record** | Websites (**Web**) and any Windows program (**Desktop**). Clicks and shortcuts are captured as they happen. |
+| 🔍 **Check each capture** | A ✓, ⚠ or ✕ on every capture, and a ▸ that shows what was saved, the controls around it, and where you clicked. |
+| 🧩 **Steps and notes** | Group clicks into steps like *Sign in* and *Search*, and say what each one is for. |
+| ⏸️ **Pause and wait** | Pause with Ctrl+Alt+P, add a wait with Ctrl+Alt+W. |
+| 📋 **Tables** | A click in a row becomes "the row where *Order #* is ...". Ctrl+C on a table keeps its headings and row count. |
+| ✂️ **Snip** | While recording, find a button by its picture, its words, a colour, or a place beside a label. |
+| 🪶 **Light mode** | No blur or motion, for slow computers, remote desktops and virtual machines. Turns on by itself there. |
+| 🗺️ **Flow map** | Drag cards into order, skip one, add branches, see each screen. |
+| ▶️ **Play** | BDX does the job again, lighting up each thing, with the values you type in a `.env` file. |
+| 🤖 **Build code** | A complete Python bot, plus **Build & play** to watch its own code run. |
+| 📁 **Save and share** | Autosave, project folders and zips, and **Copy for AI**. |
+
+<p align="center"><img src="docs/handbook/map-branch-saved.png" alt="The flow map with a branch" width="700"></p>
+
+Every feature is explained step by step, with pictures, in the **[handbook](docs/HANDBOOK.md)**.
+
+## Your privacy
+
+- What you type is **never read**. The values Play needs are typed by you in a `.env` file that stays on your computer;
+  BDX never shows, logs or copies them.
+- Every label, heading, note and window title is **checked before it's kept**. Anything that looks like a name, an ID,
+  a date, an email, a phone number or a password is dropped.
+- **No full screenshots** are kept: only pictures you snip, and only after they're checked.
+- Your **Windows user name is hidden** in every path BDX saves.
+
+## Questions and problems
+
+Found a bug or have an idea? [Open an issue](https://github.com/Dulaj007/bdx-app/issues). The handbook's
+[troubleshooting table](docs/HANDBOOK.md#17-when-something-goes-wrong) covers the common ones.
+
+---
+
+<p align="center"><sub>BDX is developed by <b>Yasitha Dulaj</b>. This repository holds the downloads and the handbook.</sub></p>
