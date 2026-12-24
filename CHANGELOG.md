@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.8 - 2026-12-25
+
+- **Play always builds first.** There were two ways to play, and they could behave differently. Now there is one: Play builds
+  the bot's code from the recording as it is now, then runs it. The Code card and "Build & play" are gone.
+- **Play knows when you recorded more.** The button at the top lights up and says how many steps are new. Press it to load
+  them, or just press Play.
+- **Every click reaches the program.** BDX stays on top of other windows. When it lay over the program being played, the
+  clicks landed on BDX and the program never got them. BDX now steps aside while a Windows program is played, and goes back
+  on top afterwards.
+- **One bar in Record and Play: Open, Map, Build, Save.** Above it, when the recording was last saved and where.
+- **Every recording has a name and one folder.** The name counts up by itself until you type your own. The folder holds the
+  steps, the pictures, the report and the bot's code. The bin beside the name moves it all to the Recycle Bin, after asking.
+- **Save asks for a name and a description.** The place is already picked (`Documents\BDX\saved`). The bot's code is saved
+  too, never the `.env` with your values.
+- **Notes are typed in place**, on the step or the capture itself.
+- **More room for the captured list.** The upper part of Record is a few compact lines.
+- **A recording started in the same second as another one gets its own folder.** They used to share one.
+
 ## 0.2.7 - 2026-12-25
 
 - **Stop always stops.** A double click on the round button could start two recordings at once. Stop ended one, the other went
