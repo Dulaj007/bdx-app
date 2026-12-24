@@ -1,0 +1,18 @@
+# Changelog
+
+## 0.2.5 - 2026-12-24
+
+- **No boxes to type values in.** Play no longer asks for user names and passwords in BDX's window. It makes a `.env` in the
+  recording's `bot` folder, opens it in Notepad and asks you to fill it in and save it. The window shows only each name and
+  whether it is filled in. Play, Build & play and the bot all read that one file; Save folder and its zip leave it out.
+- **Clicks that closed a dialog are recorded.** A button such as OK that closes its window at once was recorded as whatever was
+  behind it. BDX now looks at what is under the mouse before the press. In recordings made before, such a click is
+  recognised and played at its place in the dialog.
+- **Every step plays.** Play waits for the program as long as the recording did, finds windows whose class changes on each
+  run (which stopped picture steps), tells controls that share an id apart, and waits while a closing dialog still holds
+  the main window. The steps list is above the code and says how many there are to do.
+- **Code for each way of recording.** The built bot has its own line for a menu item, a grid cell, a place in a window, a
+  picture, words, a colour and an SAP control, and `locators.toml` says how each thing is found.
+- **Two downloads, each with its commands.** With the web pack inside (`-full`), or without it. Both have a `commands.txt` with
+  what to run to install the web pack (`BDX.exe --web-pack`, or pip) and the `requirements.txt` it needs.
+- **The bot starts the program.** By its path, or by its name when Windows or Program Files knows it.
