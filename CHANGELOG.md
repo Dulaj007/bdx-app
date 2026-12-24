@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.6 - 2026-12-24
+
+- **Pictures are kept on slow computers too.** The first time Windows' text reader is used it can take a while to start. BDX
+  gave up after 10 seconds, said the reader was not on the computer and refused the picture. It now gets the reader ready
+  when the snip tool opens and gives the first read up to a minute. If there is still no answer it says so and asks you to
+  try again. A picture that could not be read is still never kept.
+- **Web steps keep their order on slow pages.** BDX read a page's title before it recorded that the page opened, so something
+  clicked or filled in meanwhile could be recorded first and play in the wrong order.
+- **A recording that cannot start says so.** When the browser failed to open at once, BDX could go on showing that it was
+  recording.
+
 ## 0.2.5 - 2026-12-24
 
 - **No boxes to type values in.** Play no longer asks for user names and passwords in BDX's window. It makes a `.env` in the
