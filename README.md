@@ -32,7 +32,7 @@ From those steps BDX can:
 
 ## Try it in two steps
 
-1. Download **`bdx-0.2.6-windows-full.zip`** (about 75 MB, everything inside) from the
+1. Download **`bdx-0.2.7-windows-full.zip`** (about 75 MB, everything inside) from the
    [latest release](https://github.com/Dulaj007/bdx-app/releases/latest) and unzip it anywhere: your Desktop, a
    USB stick, or a shared network folder.
 2. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
@@ -43,15 +43,15 @@ the first time.
 
 **You need:** Windows 10 or 11. For websites, Microsoft Edge (it comes with Windows).
 
-**Only recording programs?** The smaller `bdx-0.2.6-windows.zip` (32 MB) is enough; for websites, run the
+**Only recording programs?** The smaller `bdx-0.2.7-windows.zip` (32 MB) is enough; for websites, run the
 command in its `commands.txt` once, or let BDX install the web pack the first time you record a website.
 
 ## Which download?
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.6-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.6-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
+| **`bdx-0.2.7-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.7-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
 
 Both hold `commands.txt` (what to run to install the web pack) and `requirements.txt` (what it installs).
 
