@@ -1,0 +1,590 @@
+<p align="center"><img src="../brand/bdx-logo.png" alt="BDX" width="360"></p>
+
+<h1 align="center">The BDX Handbook</h1>
+
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.5 · Developed by <b>Yasitha Dulaj</b></sub></p>
+
+---
+
+This handbook walks you through every part of BDX, with a picture of each one and a worked example you can copy.
+You don't need to know anything about code.
+
+## Contents
+
+1. [BDX in one minute](#1-bdx-in-one-minute)
+2. [Install and start](#2-install-and-start)
+3. [A tour of the window](#3-a-tour-of-the-window)
+4. [Your first recording: a website](#4-your-first-recording-a-website)
+5. [Recording a Windows program](#5-recording-a-windows-program)
+6. [Steps: keeping the work in order](#6-steps-keeping-the-work-in-order)
+7. [Extra tools while you record](#7-extra-tools-while-you-record)
+8. [Tables and lists](#8-tables-and-lists)
+9. [Snip: when BDX can't read something](#9-snip-when-bdx-cant-read-something)
+10. [The flow map](#10-the-flow-map)
+11. [Play: watch BDX do the work](#11-play-watch-bdx-do-the-work)
+12. [Build code: get a bot of your own](#12-build-code-get-a-bot-of-your-own)
+13. [Saving and sharing](#13-saving-and-sharing)
+14. [Your privacy](#14-your-privacy)
+15. [Window options](#15-window-options)
+16. [Keyboard shortcuts](#16-keyboard-shortcuts)
+17. [When something goes wrong](#17-when-something-goes-wrong)
+
+---
+
+
+## 1. BDX in one minute
+
+You do a job on a website or in a Windows program, like signing in and checking an order. BDX sits beside you
+and writes down each thing you click, as a **step**.
+
+When you're done, BDX can:
+
+| | What you get |
+|---|---|
+| ▶️ **Play** | BDX does the job again by itself, lighting up each thing as it goes, so you can see it works. |
+| 🗺️ **Flow map** | Your steps as cards you can move around, with "if this pops up, do that" branches. |
+| 📁 **Project folder** | A neat folder with plain-word instructions a developer, or an AI chat, can turn into a bot. |
+| 🤖 **Build code** | The bot itself: a small Python project that does the job on its own. |
+
+> **The one rule BDX never breaks:** it records *where* you typed, never *what* you typed. Your passwords, names
+> and numbers are never saved. [Section 14](#14-your-privacy) explains how.
+
+## 2. Install and start
+
+**You need:** Windows 10 or 11. Nothing to install.
+
+**Which download?**
+
+| Download | Size | Records and plays | Needs |
+|---|---|---|---|
+| **`bdx-0.2.5-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.5-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+
+
+1. Download **`bdx-0.2.5-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.5-windows.zip` (32 MB) is enough.
+2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
+3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
+
+BDX opens in about a second. Your recordings and settings go in **`Documents\BDX`**, never next to `BDX.exe`, so one
+copy on a network share works for everyone.
+
+**For recording websites** BDX uses Microsoft Edge, which comes with Windows, driven by the **web pack** (Playwright,
+about 120 MB). The **full** download already has it inside (the `packs` folder next to `BDX.exe`: keep it there), so
+there is nothing to install. With the smaller download, the first time you record or play a website BDX asks to install it:
+
+- **Install** downloads it from PyPI and checks every file before using it. It takes a minute or two, once.
+- **From a command prompt:** `commands.txt`, next to `BDX.exe`, has the command that installs it (`start /wait BDX.exe
+  --web-pack`), and another way with Python's pip for when that is blocked.
+- **No internet?** Use the **full** download.
+
+Recording programs, snips and playing programs need nothing extra.
+
+**Is everything working?** Run `BDX.exe --check` (or `BDX.bat --check`). It tests each part and writes the result to
+`Documents\BDX\bdx-check.txt`.
+
+The first time BDX opens, a short **guided tour** shows you around. Each tour opens once. **Don't show tips again**
+turns them all off; the **?** menu still has every one.
+
+<p align="center">
+  <img src="handbook/tour-welcome.png" alt="The welcome tour" width="300">
+  &nbsp;
+  <img src="handbook/tour-step.png" alt="A step of the tour" width="300">
+</p>
+
+## 3. A tour of the window
+
+<p align="center"><img src="handbook/record-ready.png" alt="BDX ready to record" width="340"></p>
+
+From top to bottom:
+
+| Part | What it does |
+|---|---|
+| **Logo and status** | The pill says what BDX is doing: *Ready*, *Recording 0:42*, *Paused*. |
+| **?** | Guided tours. Pick any one to see it again. |
+| **Pin** | Keeps BDX on top of other windows, so it never hides behind your work. |
+| **Record / Play** | The two halves of BDX. Record is where you capture; Play is where you replay. |
+| **Lightning** | Light mode: no blur or motion, for slow computers and remote desktops ([section 15](#15-window-options)). |
+| **Web / Desktop** | What you're recording: a website or a Windows program. |
+| **Address or program box** | The website's address, or the program's `.exe` file. |
+| **Full / Free capture** | Full puts clicks into named steps. Free keeps one simple list. |
+| **The round button** | Starts and stops recording. It glows red while recording. |
+| **Step 1 ▾, +, 🗑** | Pick the current step, start a new one, delete one. |
+| **Snip card** | Shows while recording: find something by how it looks ([section 9](#9-snip-when-bdx-cant-read-something)). |
+| **Captured** | Everything recorded so far, newest at the bottom. Press ▸ on one to see what was saved. |
+| **Notes, Map** | Extra tools (sections 7 and 10). |
+| **Reopen, Copy for AI, Save folder** | Open an old recording, copy this one for an AI chat, save it as a project. |
+
+<p align="center"><img src="handbook/help-menu.png" alt="The help menu with every guided tour" width="300"></p>
+
+## 4. Your first recording: a website
+
+**The example:** you sign in to a company portal and look up an order's status. Let's record it.
+
+**Step 1: type the address.** Pick **Web**, paste the portal's address, and leave **Full capture** on.
+
+<p align="center">
+  <img src="handbook/record-needs-address.png" alt="Typing the address" width="300">
+  &nbsp;
+  <img src="handbook/record-recording.png" alt="Recording" width="300">
+</p>
+
+If you press the round button before typing an address, BDX reminds you: the browser only opens once it knows where to
+go.
+
+**Step 2: press the round button.** A fresh browser opens at the portal. The status pill turns red and counts the time.
+
+**Step 3: do the job as you normally would.** Type your user name, your password, click **Sign in**. Each action
+appears in **Captured** the moment it happens:
+
+```
+Typed into "Username"
+Typed into "Password"
+Clicked "Sign in"
+Read "Status: Complete"
+```
+
+Look closely: BDX wrote *Typed into "Username"*, not what you typed. That's the privacy rule at work.
+
+**Step 4: start a new step for the next part.** Press **+** and BDX starts *Step 2*. Search for the order, then click
+the status. Now the list has two groups, one per step.
+
+<p align="center"><img src="handbook/record-two-steps.png" alt="Two steps recorded" width="300"></p>
+
+**Step 5: press the round button again to stop.** That's it. Your recording is already saved (BDX saves after every
+click), and the bottom line shows where.
+
+**What to do next:**
+- **Play** it to check it works ([section 11](#11-play-watch-bdx-do-the-work)).
+- **Map** it to tidy the order ([section 10](#10-the-flow-map)).
+- **Build code** to get a bot ([section 12](#12-build-code-get-a-bot-of-your-own)).
+
+## 5. Recording a Windows program
+
+Pick **Desktop**. Then either:
+
+- type or **Browse** to the program's `.exe` and BDX starts it for you, or
+- leave the box empty and just click in a program that's already open.
+
+Press the round button and work as usual. BDX records every click on the screen, in any program: buttons, boxes,
+menus, tabs and list rows.
+
+<p align="center"><img src="handbook/record-desktop.png" alt="Desktop mode" width="300"></p>
+
+**Tips**
+
+- **A path copied from Explorer** ("Copy as path") works as it is, quotes and all.
+- **Programs run as administrator** hide their buttons from a BDX that isn't. BDX warns you once. Start BDX the same
+  way as the program if you need it.
+- **Java programs** are read through Java's own accessibility bridge when it's turned on.
+- **BDX ignores itself.** Clicks on BDX's own window are never recorded.
+
+## 6. Steps: keeping the work in order
+
+A **step** is one part of the job, like *Sign in*, *Search* or *Save*. Steps make a recording easy to read and give the
+built bot one file per step.
+
+- **New step:** press **+**. BDX numbers it *Step 2*, *Step 3* and so on. Use the pencil on the step to say what it
+  is, for example "Find the order" ([notes](#notes)).
+- **Switch step:** pick it from the drop-down. New clicks go into the step you pick.
+- **Delete a step:** press the bin, then press it again to confirm. Its captures go with it, but BDX keeps a copy in
+  the recording's `removed.json`, so nothing is lost by accident.
+- **Remove one capture:** press the **×** on it.
+
+<p align="center"><img src="handbook/record-delete-step.png" alt="Deleting a step asks you to click again" width="300"></p>
+
+**Full or Free capture?**
+
+| | Full capture | Free capture |
+|---|---|---|
+| **Good for** | A job you'll turn into a bot | Quick looks, trying things out |
+| **Steps** | Yes, named steps | One list |
+| **On the web** | A fresh browser each time | The browser stays open between recordings, so you stay signed in |
+
+## 7. Extra tools while you record
+
+### Pause
+
+Need to do something that shouldn't be recorded, like reading an email? Press the small **pause** button on the round
+button, or **Ctrl+Alt+P** from anywhere. The pill turns amber and nothing is captured. Press it again to carry on.
+
+<p align="center"><img src="handbook/record-paused.png" alt="Paused" width="300"></p>
+
+### Wait steps
+
+Some screens need a moment, like a "Loading..." spinner or a "Saved" message. Point at it with the mouse (don't click)
+and press **Ctrl+Alt+W**. BDX records a **wait step**, and you choose what the bot should do:
+
+- **Wait until it shows**, for example until "Saved" appears;
+- **Wait until it goes away**, for example until the spinner is gone;
+- **Check it's showing now**, which fails at once if it isn't.
+
+### Keyboard shortcuts
+
+Just use them. While recording, BDX captures shortcuts on their own: Ctrl+S, F2, Ctrl+Shift+N, or Alt then F then S
+one after the other. Each one shows up in the list with what the program calls it when it can tell ("Ctrl+S (Save)").
+Use the pencil to add a note on what it does.
+
+Plain typing (letters and numbers on their own) is never recorded. Tab, Enter and Esc are recorded with the box they
+moved to. Pressing a shortcut while BDX's own window is in front isn't recorded.
+
+### Notes
+
+Notes explain *why*. They help whoever builds the bot later.
+
+- **Notes** in the list's header: about the whole recording ("Checks order status every morning for the billing
+  team").
+- **The pencil** on a step's title: about that step.
+- **The pencil** on a capture: about one click ("Signs in; the dashboard opens next").
+
+<p align="center"><img src="handbook/record-notes.png" alt="Notes on a recording, a step and a capture" width="300"></p>
+
+Notes are checked like everything else. A note that looks like it holds a name or a number is refused, and BDX tells
+you why, so you can write it again.
+
+### "What goes here?"
+
+On a box you typed into, you can describe *the kind* of value, never the value itself: "order number, 8 digits".
+Play and the built bot show this hint when they ask for the value.
+
+### Everything else is automatic
+
+You don't need to do anything special for these. BDX records them as they happen:
+
+- right-clicks and double-clicks;
+- Tab, Enter and Esc, with the box they moved to;
+- scrolling, once it stops;
+- pointing at a menu that opens without a click;
+- drag and drop (what was dragged, and where it was dropped);
+- pop-ups, new tabs, browser questions ("Are you sure?" is answered yes), downloads (only the file type);
+- what each click opened: a menu, a list, a dialog or a new window.
+
+### What was captured? The ▸ and the mark
+
+Every capture has a mark that says whether a bot can find it again:
+
+| Mark | Means |
+|---|---|
+| **✓** | Captured. What BDX saved matches exactly this thing. |
+| **⚠** | Weak. Several things matched, or it couldn't be checked. Capture it again, or add a note saying which one. |
+| **✕** | Point only. Nothing named it; only its place on the screen is known. Try reaching it with Tab, or snip it. |
+
+Press the **▸** to open the capture right there in the list. It shows:
+
+- **how it was found** (UI Automation, win32, a page selector, a picture, or only a point);
+- **around it**: the window, then each control it sits in, down to the one you clicked;
+- **where you clicked** and the element's box on the screen;
+- **every field BDX saved**, readable, and **Show the saved file** for the exact JSON in the recording.
+
+<p align="center"><img src="handbook/capture-details.png" alt="A capture opened up" width="300"></p>
+
+If you clicked *Account* and the capture says something else, you'll see it here while you can still record it again.
+
+## 8. Tables and lists
+
+When you click a row in a table, BDX asks itself: *next time, which row should the bot pick?* It records a rule, not
+the row's contents:
+
+- **"the row where *Order #* is the value you give"**, the most useful kind;
+- the first row, the last row, or the row at the same place.
+
+<p align="center">
+  <img src="handbook/record-drag-table.png" alt="A table click and a drag in the list" width="300">
+  &nbsp;
+  <img src="handbook/record-table-row.png" alt="Choosing how a row is found" width="300">
+</p>
+
+Change the rule from the drop-down under the capture. When Play runs, it asks for the order number and finds that row
+even if the list has changed. If no row matches, or several do, Play stops rather than guess.
+
+**A table BDX can't see into?** Some programs draw their own grids, and a click there tells BDX nothing about rows or
+columns (the capture says so). Select the table and press **Ctrl+C** while recording. BDX reads the copy, keeps only
+the column headings and the number of rows, and lets the rest go: no cell is ever kept. If the copy holds no table,
+snip it instead (section 9).
+
+## 9. Snip: when BDX can't read something
+
+Some screens tell BDX nothing about their buttons: remote desktops, old programs, games, pictures of buttons. For those,
+you show BDX what to look for by **snipping** it, in the middle of a web or desktop recording, without stopping.
+
+While you record, the **Snip card** sits under the step picker. Pick a way, then press **Snip** (or **Ctrl+Alt+S**).
+BDX hides itself and freezes the screen, so you can mark things calmly. The snip goes into the current step like any
+other capture, and Play finds it on the screen, in web recordings too.
+
+<p align="center"><img src="handbook/record-snip.png" alt="The Snip card while recording" width="300"></p>
+
+There are six ways to find something:
+
+| Way | Use it for | Example |
+|---|---|---|
+| **Picture** | A button or icon | The orange *Save* button |
+| **Words** | Text on the screen | Find "Member ID", then click beside it |
+| **Anchor** | A place next to something steady | The empty box to the right of the "Member ID" label |
+| **Screen** | Checking the right screen is showing | "Is this the order screen?" |
+| **Change** | Waiting for an area to change, or stop changing | Wait until the progress bar stops moving |
+| **Colour** | A status light | Wait until the light turns green |
+
+**How a snip works (Picture, as an example):**
+
+1. **Click the window** the button is in. BDX remembers the window, not the whole screen.
+2. **Draw a tight box** around the button. Keep it small and unique.
+3. **Click where to press** inside it.
+4. **Name it** ("Save button"), pick what the bot does (click, double-click, right-click or type), and save.
+
+<p align="center">
+  <img src="handbook/snip-window.png" alt="Pick the window" width="420">
+  &nbsp;
+  <img src="handbook/snip-region.png" alt="Mark where to look" width="420">
+</p>
+<p align="center"><img src="handbook/snip-panel.png" alt="Name it and save" width="720"></p>
+
+Before a picture is kept, Windows' own text reader reads it and BDX checks nothing private is in it. You also tick a
+box to say you looked at it yourself. The picture is saved small, never as a whole screen.
+
+**Keeping a picture of the area too (optional).** The small picture is what the bot looks for. If you want whoever reads
+the recording later to see *where* it is, tick **Also keep a picture of the area it looks in**. Save becomes **Next:
+black out** and opens a small editor showing that area:
+
+- Lines BDX reads as personal (a name, a number, a date) are already blacked out.
+- Drag to add a black box. Click a box to take it away. **Undo** (Ctrl+Z) and **Clear all** help.
+- Tick **I looked: every personal detail is blacked out**, then **Save both**.
+
+BDX blacks out your boxes itself, on the frozen screen, and reads the result again. If it can still read anything that
+looks personal, it blacks that out too, outlines it in red and asks you to look again. Nothing is saved until the area
+reads clean and you ticked the box. The area picture is saved as `snippets/NNN_area_<name>.png`, for people only: the bot
+never uses it. Leave the tick off and nothing more is kept.
+
+<p align="center"><img src="handbook/snip-blackout.png" alt="Blacking out the area picture" width="720"></p>
+
+<p align="center">
+  <img src="handbook/snip-words.png" alt="Snipping words" width="420">
+  &nbsp;
+  <img src="handbook/snip-colour.png" alt="Snipping a colour" width="420">
+</p>
+
+Image steps show up in the list like any other step:
+
+<p align="center"><img src="handbook/image-items.png" alt="Image steps in the list" width="300"></p>
+
+## 10. The flow map
+
+Press **Map** to see your recording as cards on a 3D floor. Each step is a coloured area, and arrows show the order a
+bot will follow.
+
+<p align="center"><img src="handbook/map-opened.png" alt="The flow map" width="760"></p>
+
+**Moving around:** drag the floor to look around, scroll to zoom. **Top view** (or **T**) looks straight down like a
+diagram. **Fit** (or **F**) shows every card.
+
+<p align="center"><img src="handbook/map-top-view.png" alt="Top view" width="760"></p>
+
+**Changing the flow**
+
+- **Move a card:** drag it.
+- **Join two cards:** drag from a card's dot to another card.
+- **Remove an arrow:** click it.
+- **More options:** right-click a card to skip it (the bot won't do it) or move it to another step.
+
+<p align="center"><img src="handbook/map-menu.png" alt="Right-click a card" width="760"></p>
+
+**Saving.** Changes are a draft until you press **Save** (or **Ctrl+S**). BDX checks the flow first. If a card is left
+hanging or the arrows go round in a circle, the problem cards turn red and a note says how to fix them.
+
+<p align="center">
+  <img src="handbook/map-problem.png" alt="A problem found before saving" width="420">
+  &nbsp;
+  <img src="handbook/map-saved.png" alt="Saved" width="420">
+</p>
+
+**Reset** throws away unsaved changes. **Recorded order** puts every card back the way you recorded it.
+
+### Branches: "if this pops up, do that"
+
+Real work has surprises, like a "Duplicate order" warning that only shows sometimes. Add a **branch**:
+
+> After *Submit*, if the *Duplicate order* dialog **appears** within **5** seconds, click *Close*. Do this at most
+> **3** times, then carry on.
+
+Click a card, press **Add a branch**, and fill in the sentence. Branches show as amber dashed arrows.
+
+<p align="center">
+  <img src="handbook/map-branch.png" alt="Adding a branch" width="420">
+  &nbsp;
+  <img src="handbook/map-branch-saved.png" alt="A saved branch" width="420">
+</p>
+
+### Screens
+
+Press **Screens** to stand a small drawing of each screen behind its cards. Click a card to see its screen with the
+thing it touched lit up. For a table row, the side panel is also where you change how the row is found.
+
+<p align="center">
+  <img src="handbook/map-screen.png" alt="A card's screen" width="420">
+  &nbsp;
+  <img src="handbook/map-row-rule.png" alt="Changing a row rule on the map" width="420">
+</p>
+
+**Fly through** travels along the flow card by card, detours included: a nice way to check it reads right.
+
+Play, the saved folder and the built bot all follow the saved map.
+
+## 11. Play: watch BDX do the work
+
+Open the **Play** tab. Pick **Use the current recording**, or **Open a saved file...** for an older one.
+
+<p align="center">
+  <img src="handbook/play-empty.png" alt="Play, nothing loaded" width="300">
+  &nbsp;
+  <img src="handbook/play-loaded.png" alt="Play lists the values its .env needs" width="300">
+</p>
+
+**Fill in the values.** BDX never kept what you typed, so Play needs it from you: the user name, the password, the order
+number. You don't type them in BDX's window. Press **Edit values (.env)**, or just **Play**: BDX makes a small file called
+`.env` and opens it in Notepad. Type each value after its `=`, save the file, and press **Play**.
+
+The window shows each value's name and whether it is *filled in* or *blank*, never the value itself. The file stays in the
+recording's `bot` folder, so you fill it in once. **Play without them** skips the boxes that are blank.
+
+If the website's address had a private number in it, the file also has a `PORTAL_URL` line for the address to open.
+
+> **Sending a recording to someone?** Use **Save folder...**: it leaves the `.env` out. If you zip a recording's folder by
+> hand, delete `bot\.env` first.
+
+**Pick a speed** (Slow, Normal or Fast) and press **Play**. BDX opens the page or finds the program and does each
+step, lighting up each thing as it goes. Each step gets a green tick.
+
+<p align="center">
+  <img src="handbook/play-running.png" alt="Playing" width="300">
+  &nbsp;
+  <img src="handbook/play-done.png" alt="Finished" width="300">
+</p>
+
+**If something can't be found,** Play stops at that step, marks it red and says why. Nothing after it runs.
+
+<p align="center"><img src="handbook/play-failed.png" alt="A step that could not be done" width="300"></p>
+
+## 12. Build code: get a bot of your own
+
+In Play, press **Build code** (the flow map has the same button). BDX writes a complete bot in a `bot` folder next to
+your recording and makes the `.env` its values go in.
+
+<p align="center"><img src="handbook/code-built.png" alt="The bot was built" width="300"></p>
+
+**What you get,** using the order example from section 4:
+
+```
+bot/
+  main.py                   run this to do the whole job
+  tasks/t01_sign_in.py      one file per step you recorded
+  tasks/t02_find_the_order.py
+  locators.toml             how each thing on the screen is found
+  .env                      the values the bot types: you fill this in
+  .env.example              the same list, blank, to share
+  config.toml               how fast to go, how long to wait
+  runtime/                  the engine, copied in so the bot runs on its own
+  tests/                    a quick check
+```
+
+Each task reads almost like the list in BDX's window:
+
+```python
+def run(bot: Bot) -> None:
+    bot.web.fill("order_number", bot.value("STEP2_ORDER_NUMBER"))  # Typed into "Order number"
+    bot.web.click("search")  # Clicked "Search"
+    bot.web.read("status")  # Read "Status" (use what it returns; never log it)
+```
+
+And `.env` lists every value, grouped by task, with your hints:
+
+```ini
+# Where the portal opens.
+PORTAL_URL=https://portal.example.test/login
+
+# ---- Task 1: Sign in ----
+# Username
+STEP1_USERNAME=
+# Password
+# A password: keep .env private.
+STEP1_PASSWORD=
+
+# ---- Task 2: Find the order ----
+# Order number: order number, 8 digits
+STEP2_ORDER_NUMBER=
+```
+
+**To run the bot:** fill in the blanks in `.env`, save it, and run `python main.py`.
+
+**Build & play** builds the bot and runs it straight away with the values in its `.env`, so you can watch the bot's
+own code do the work. Each step lights up as the code reaches it. If something fails, BDX names the exact file and line.
+
+**Changed a file in the bot?** Build again and BDX keeps your version, writing its own new version beside it as
+`<file>.new` for you to compare.
+
+## 13. Saving and sharing
+
+- **You never lose work.** BDX saves after every click, in its `autosave` folder: one folder per recording, plus a
+  readable text report.
+- **Save folder...** saves the recording as one tidy project folder (by default in `Documents\BDX projects`), and can
+  make a zip to send.
+- **Copy for AI** copies the whole recording in plain words, ready to paste into an AI chat and say "build me a bot
+  from this". The copy button on a single capture copies just that one.
+- **Reopen a recording...** opens an earlier recording and keeps adding to it.
+
+<p align="center">
+  <img src="handbook/save-folder.png" alt="Save as a project folder" width="300">
+  &nbsp;
+  <img src="handbook/save-done.png" alt="Saved" width="300">
+</p>
+
+## 14. Your privacy
+
+BDX was built for work where screens show private details. These promises hold everywhere:
+
+1. **What you type is never read.** BDX only notes *that* you typed into a box. The values Play and
+   the bot need are typed by you in a `.env` file that stays on your computer. BDX reads it when playing starts and never
+   shows, logs or copies a value. Save folder and its zip leave it out.
+2. **Every piece of text is checked before it's kept.** Labels, headings, menu items, window titles, notes and step
+   names all go through a privacy check. Anything that looks like a person's name, an ID number, a date, an email, a
+   phone number or a password is dropped.
+3. **No full screenshots are kept.** A picture is only saved when you snip it, and only after it's been checked. An area
+   picture is kept only when you ask for it, after you black out what is personal and BDX reads it clean.
+4. **Your Windows user name is hidden** in every path BDX saves.
+5. **Web addresses lose their private parts.** Numbers and IDs in an address become `:id`, and the part after `?` is
+   never kept.
+
+## 15. Window options
+
+- **Glass** (Windows 11): the windows behind BDX show through, softly blurred. The glass button in the header turns it
+  on and off, and BDX remembers your choice.
+- **Light mode** (the lightning button): no blur, no motion, and the flow map opens flat and moves without animation.
+  BDX turns it on by itself on remote desktops, virtual machines and computers with few processor cores. Press the
+  button to choose yourself; BDX remembers.
+- **Pin** keeps BDX above every other window.
+- **A short screen?** The window scrolls; nothing gets squashed.
+
+## 16. Keyboard shortcuts
+
+| Keys | What they do | Where |
+|---|---|---|
+| **Ctrl+Alt+P** | Pause or resume recording | Anywhere |
+| **Ctrl+Alt+W** | Record a wait step for what's under the mouse | Anywhere, while recording |
+| **Ctrl+Alt+S** | Open the Snip tool | Anywhere, while recording |
+| **Ctrl+S** | Save the flow | Flow map |
+| **T** | Top view | Flow map |
+| **F** | Fit every card | Flow map |
+
+## 17. When something goes wrong
+
+| What you see | What to do |
+|---|---|
+| BDX feels slow | Turn on light mode (the lightning button). |
+| "Install the web pack" | Press **Install**, or run the command in `commands.txt`. With no internet, use the full download. |
+| The browser doesn't open | Make sure you typed an address and Edge is installed. Run `BDX.exe --check` to see what's missing. |
+| A capture has a **⚠** or **✕** | Press its ▸ to see what was saved and why. Usually a note, a different row rule, or a snip fixes it. |
+| Clicks in a program aren't recorded properly | The program may be running as administrator. Start BDX as administrator too. |
+| Play stops at a step | Read the red message. The page may have changed; record that step again, or fix it on the map. |
+| A snip is refused | The picture may show private text, or this PC has no Windows text reader. Snip a tighter area. |
+| "Not reopened: ... open in another program" | A sync app or virus scanner has the file open. Wait a moment, then reopen. |
+
+---
+
+<p align="center"><sub>BDX · Browser &amp; Desktop eXtractor · developed by <b>Yasitha Dulaj</b></sub></p>
