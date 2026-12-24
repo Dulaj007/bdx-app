@@ -27,12 +27,12 @@ From those steps BDX can:
   &nbsp;
   <img src="docs/handbook/capture-details.png" alt="A capture opened to show what was saved" width="260">
   &nbsp;
-  <img src="docs/handbook/play-done.png" alt="Played back, every step ticked" width="260">
+  <img src="docs/handbook/play-report.png" alt="The report of a play: what was done, what failed and why" width="260">
 </p>
 
 ## Try it in two steps
 
-1. Download **`bdx-0.2.8-windows-full.zip`** (about 75 MB, everything inside) from the
+1. Download **`bdx-0.2.9-windows-full.zip`** (about 75 MB, everything inside) from the
    [latest release](https://github.com/Dulaj007/bdx-app/releases/latest) and unzip it anywhere: your Desktop, a
    USB stick, or a shared network folder.
 2. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
@@ -43,15 +43,15 @@ the first time.
 
 **You need:** Windows 10 or 11. For websites, Microsoft Edge (it comes with Windows).
 
-**Only recording programs?** The smaller `bdx-0.2.8-windows.zip` (32 MB) is enough; for websites, run the
+**Only recording programs?** The smaller `bdx-0.2.9-windows.zip` (32 MB) is enough; for websites, run the
 command in its `commands.txt` once, or let BDX install the web pack the first time you record a website.
 
 ## Which download?
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.8-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.8-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
+| **`bdx-0.2.9-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.9-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
 
 Both hold `commands.txt` (what to run to install the web pack) and `requirements.txt` (what it installs).
 
@@ -60,16 +60,16 @@ Both hold `commands.txt` (what to run to install the web pack) and `requirements
 | | |
 |---|---|
 | 🔴 **Record** | Websites (**Web**) and any Windows program (**Desktop**). Clicks and shortcuts are captured as they happen. |
-| 🔍 **Check each capture** | A ✓, ⚠ or ✕ on every capture, and a ▸ that shows what was saved, the controls around it, and where you clicked. |
+| 🔍 **Check each capture** | A ⚠ on a capture a bot may not find again, with a count at the top, and a ▸ that shows what was saved and where you clicked. |
 | 🧩 **Steps and notes** | Group clicks into steps like *Sign in* and *Search*, and say what each one is for. |
 | ⏸️ **Pause and wait** | Pause with Ctrl+Alt+P, add a wait with Ctrl+Alt+W. |
 | 📋 **Tables** | A click in a row becomes "the row where *Order #* is ...". Ctrl+C on a table keeps its headings and row count. |
 | ✂️ **Snip** | While recording, find a button by its picture, its words, a colour, or a place beside a label. |
-| 🪶 **Light mode** | No blur or motion, for slow computers, remote desktops and virtual machines. Turns on by itself there. |
+| 💧 **Blur** | The windows behind BDX show through on Windows 11. One button turns it and all motion off; on slow computers and remote desktops it starts off. |
 | 🗺️ **Flow map** | Drag cards into order, skip one, add branches, see each screen. |
-| ▶️ **Play** | BDX does the job again, lighting up each thing, with the values you type in a `.env` file. |
+| ▶️ **Play** | One button. BDX hides and a very small player shows each step, with stop, start again and a speed bar. Afterwards a report says what was done, what failed and why. |
 | 🤖 **Build** | A complete Python bot. **Play** builds it by itself and runs its own code, so what you watch is what you get. |
-| 📁 **Save and share** | Autosave, project folders and zips, and **Copy for AI**. |
+| 📁 **Save and share** | Autosave, project folders and zips, and one icon that copies every step for an AI chat. |
 
 <p align="center"><img src="docs/handbook/map-branch-saved.png" alt="The flow map with a branch" width="700"></p>
 

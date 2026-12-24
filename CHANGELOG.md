@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.2.9 - 2026-12-25
+
+- **One window.** The Record and Play switch is gone. Play is a button in the bar at the bottom: Open, Map, Build, Play,
+  Save.
+- **BDX gets out of the way while it plays.** The window hides, and a very small player stays in the corner: the step being
+  done, stop, start again, and a bar that changes the speed while it plays. The bot moves the player aside before it clicks
+  underneath it.
+- **A report after every play.** A small button lists every step: done and how long it took, failed and why, skipped or not
+  reached. It can be copied as text.
+- **The blur works.** When BDX had started without it, its button could do nothing until the next start, and Windows turned
+  the blur grey as soon as another program was used. One button now turns the blur and all movement on and off.
+- **A calmer look.** One quiet colour for what matters, red only for recording, even gaps, and short texts. The Save button
+  no longer shouts, and Map has a new icon.
+- **Weak captures are counted.** A warning sign with a number beside the captured count replaces the "found again" text.
+  Press it to see why. Each weak capture still has its own sign.
+- **Copy is an icon** beside the count. It copies every step.
+- **A new app icon** on a clear background.
+- **A file someone sent you opens like any other recording.** It gets its own folder, so it can be added to, changed and
+  saved.
+- **The bot's speed can be a number** in `config.toml`: `2` is twice as fast.
+
 ## 0.2.8 - 2026-12-25
 
 - **Play always builds first.** There were two ways to play, and they could behave differently. Now there is one: Play builds
