@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.7 - 2026-12-25
+
+- **Stop always stops.** A double click on the round button could start two recordings at once. Stop ended one, the other went
+  on: the window kept saying it was recording and Play stayed empty. Only one recording can start now, a double click counts
+  once, and a recording that hangs is let go.
+- **Stop asks where to save.** The save sheet opens by itself, with the name ready to type. The button is now just "Save".
+- **Play has the recording you just made.** It is loaded when you open Play. While you are still recording, "Stop and play
+  current recording" ends it and loads every step, and after opening a saved file one button goes back to it.
+- **The round button blinks slowly while recording**, in light mode too.
+
 ## 0.2.6 - 2026-12-24
 
 - **Pictures are kept on slow computers too.** The first time Windows' text reader is used it can take a while to start. BDX

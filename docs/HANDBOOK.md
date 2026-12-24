@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.6 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.7 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.6-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.6-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.7-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.7-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.6-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.6-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.7-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.7-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -112,7 +112,7 @@ From top to bottom:
 | **Snip card** | Shows while recording: find something by how it looks ([section 9](#9-snip-when-bdx-cant-read-something)). |
 | **Captured** | Everything recorded so far, newest at the bottom. Press ▸ on one to see what was saved. |
 | **Notes, Map** | Extra tools (sections 7 and 10). |
-| **Reopen, Copy for AI, Save folder** | Open an old recording, copy this one for an AI chat, save it as a project. |
+| **Reopen, Copy for AI, Save** | Open an old recording, copy this one for an AI chat, save it as a project. |
 
 <p align="center"><img src="handbook/help-menu.png" alt="The help menu with every guided tour" width="300"></p>
 
@@ -150,7 +150,7 @@ the status. Now the list has two groups, one per step.
 
 <p align="center"><img src="handbook/record-two-steps.png" alt="Two steps recorded" width="300"></p>
 
-**Step 5: press the round button again to stop.** That's it. Your recording is already saved (BDX saves after every
+**Step 5: press the round button again to stop.** BDX asks for a name and where to save it. Not now? Your recording is already kept (BDX saves after every
 click), and the bottom line shows where.
 
 **What to do next:**
@@ -429,7 +429,7 @@ Play, the saved folder and the built bot all follow the saved map.
 
 ## 11. Play: watch BDX do the work
 
-Open the **Play** tab. Pick **Use the current recording**, or **Open a saved file...** for an older one.
+Open the **Play** tab. The recording you just made is already loaded. Still recording? Press **Stop and play current recording**. For an older one, press **Open a saved recording...**
 
 <p align="center">
   <img src="handbook/play-empty.png" alt="Play, nothing loaded" width="300">
@@ -446,7 +446,7 @@ recording's `bot` folder, so you fill it in once. **Play without them** skips th
 
 If the website's address had a private number in it, the file also has a `PORTAL_URL` line for the address to open.
 
-> **Sending a recording to someone?** Use **Save folder...**: it leaves the `.env` out. If you zip a recording's folder by
+> **Sending a recording to someone?** Use **Save**: it leaves the `.env` out. If you zip a recording's folder by
 > hand, delete `bot\.env` first.
 
 **Pick a speed** (Slow, Normal or Fast) and press **Play**. BDX opens the page or finds the program and does each
@@ -523,7 +523,7 @@ own code do the work. Each step lights up as the code reaches it. If something f
 
 - **You never lose work.** BDX saves after every click, in its `autosave` folder: one folder per recording, plus a
   readable text report.
-- **Save folder...** saves the recording as one tidy project folder (by default in `Documents\BDX projects`), and can
+- **Save** saves the recording as one tidy project folder (by default in `Documents\BDX projects`), and can
   make a zip to send.
 - **Copy for AI** copies the whole recording in plain words, ready to paste into an AI chat and say "build me a bot
   from this". The copy button on a single capture copies just that one.
@@ -541,7 +541,7 @@ BDX was built for work where screens show private details. These promises hold e
 
 1. **What you type is never read.** BDX only notes *that* you typed into a box. The values Play and
    the bot need are typed by you in a `.env` file that stays on your computer. BDX reads it when playing starts and never
-   shows, logs or copies a value. Save folder and its zip leave it out.
+   shows, logs or copies a value. Save and its zip leave it out.
 2. **Every piece of text is checked before it's kept.** Labels, headings, menu items, window titles, notes and step
    names all go through a privacy check. Anything that looks like a person's name, an ID number, a date, an email, a
    phone number or a password is dropped.
