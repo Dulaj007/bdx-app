@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.7 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.8 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -22,7 +22,7 @@ You don't need to know anything about code.
 9. [Snip: when BDX can't read something](#9-snip-when-bdx-cant-read-something)
 10. [The flow map](#10-the-flow-map)
 11. [Play: watch BDX do the work](#11-play-watch-bdx-do-the-work)
-12. [Build code: get a bot of your own](#12-build-code-get-a-bot-of-your-own)
+12. [Build: get a bot of your own](#12-build-get-a-bot-of-your-own)
 13. [Saving and sharing](#13-saving-and-sharing)
 14. [Your privacy](#14-your-privacy)
 15. [Window options](#15-window-options)
@@ -44,7 +44,7 @@ When you're done, BDX can:
 | ▶️ **Play** | BDX does the job again by itself, lighting up each thing as it goes, so you can see it works. |
 | 🗺️ **Flow map** | Your steps as cards you can move around, with "if this pops up, do that" branches. |
 | 📁 **Project folder** | A neat folder with plain-word instructions a developer, or an AI chat, can turn into a bot. |
-| 🤖 **Build code** | The bot itself: a small Python project that does the job on its own. |
+| 🤖 **Build** | The bot itself: a small Python project that does the job on its own. |
 
 > **The one rule BDX never breaks:** it records *where* you typed, never *what* you typed. Your passwords, names
 > and numbers are never saved. [Section 14](#14-your-privacy) explains how.
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.7-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.7-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.8-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.8-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.7-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.7-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.8-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.8-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -108,11 +108,12 @@ From top to bottom:
 | **Address or program box** | The website's address, or the program's `.exe` file. |
 | **Full / Free capture** | Full puts clicks into named steps. Free keeps one simple list. |
 | **The round button** | Starts and stops recording. It glows red while recording. |
-| **Step 1 ▾, +, 🗑** | Pick the current step, start a new one, delete one. |
+| **Name, 🗑** | The recording's name (*Recording 1*, *Recording 2*... until you type your own), and the bin that deletes the whole recording. |
+| **Step 1 ▾, +** | Pick the current step, start a new one. |
 | **Snip card** | Shows while recording: find something by how it looks ([section 9](#9-snip-when-bdx-cant-read-something)). |
-| **Captured** | Everything recorded so far, newest at the bottom. Press ▸ on one to see what was saved. |
-| **Notes, Map** | Extra tools (sections 7 and 10). |
-| **Reopen, Copy for AI, Save** | Open an old recording, copy this one for an AI chat, save it as a project. |
+| **Captured** | Everything recorded so far, newest at the bottom. Press ▸ on one to see what was saved. **Copy for AI** copies it all for an AI chat. |
+| **Auto-saved** | When it was last saved, and where. Click it to open the folder. |
+| **Open, Map, Build, Save** | Open an earlier recording, see this one as a map, make its bot, save it all in one folder. The same bar is in Play. |
 
 <p align="center"><img src="handbook/help-menu.png" alt="The help menu with every guided tour" width="300"></p>
 
@@ -150,13 +151,13 @@ the status. Now the list has two groups, one per step.
 
 <p align="center"><img src="handbook/record-two-steps.png" alt="Two steps recorded" width="300"></p>
 
-**Step 5: press the round button again to stop.** BDX asks for a name and where to save it. Not now? Your recording is already kept (BDX saves after every
-click), and the bottom line shows where.
+**Step 5: press the round button again to stop.** BDX asks for a name, a description and where to save it. Not now? Your
+recording is already kept (BDX saves after every click), and the line above the bottom bar shows where.
 
 **What to do next:**
 - **Play** it to check it works ([section 11](#11-play-watch-bdx-do-the-work)).
 - **Map** it to tidy the order ([section 10](#10-the-flow-map)).
-- **Build code** to get a bot ([section 12](#12-build-code-get-a-bot-of-your-own)).
+- **Build** it to get a bot ([section 12](#12-build-get-a-bot-of-your-own)).
 
 ## 5. Recording a Windows program
 
@@ -186,9 +187,13 @@ built bot one file per step.
 - **New step:** press **+**. BDX numbers it *Step 2*, *Step 3* and so on. Use the pencil on the step to say what it
   is, for example "Find the order" ([notes](#notes)).
 - **Switch step:** pick it from the drop-down. New clicks go into the step you pick.
-- **Delete a step:** press the bin, then press it again to confirm. Its captures go with it, but BDX keeps a copy in
+- **Delete a step:** press the bin on the step's own line in the list, then press it again to confirm. Its captures go with it, but BDX keeps a copy in
   the recording's `removed.json`, so nothing is lost by accident.
 - **Remove one capture:** press the **×** on it.
+- **Delete the whole recording:** press the bin beside its name. BDX asks first, then moves the recording's folder to the
+  Recycle Bin. **Keep it, start a new one** leaves it where it is and gives you an empty list.
+
+<p align="center"><img src="handbook/record-delete-recording.png" alt="Deleting a recording asks first" width="300"></p>
 
 <p align="center"><img src="handbook/record-delete-step.png" alt="Deleting a step asks you to click again" width="300"></p>
 
@@ -231,12 +236,13 @@ moved to. Pressing a shortcut while BDX's own window is in front isn't recorded.
 
 Notes explain *why*. They help whoever builds the bot later.
 
-- **Notes** in the list's header: about the whole recording ("Checks order status every morning for the billing
-  team").
 - **The pencil** on a step's title: about that step.
 - **The pencil** on a capture: about one click ("Signs in; the dashboard opens next").
 
-<p align="center"><img src="handbook/record-notes.png" alt="Notes on a recording, a step and a capture" width="300"></p>
+Type it right there and press **Enter** (or the tick). **Esc** leaves it as it was. What the whole recording is for goes in
+the **description** when you save it.
+
+<p align="center"><img src="handbook/record-notes.png" alt="Notes on a step and a capture" width="300"></p>
 
 Notes are checked like everything else. A note that looks like it holds a name or a number is refused, and BDX tells
 you why, so you can write it again.
@@ -429,7 +435,8 @@ Play, the saved folder and the built bot all follow the saved map.
 
 ## 11. Play: watch BDX do the work
 
-Open the **Play** tab. The recording you just made is already loaded. Still recording? Press **Stop and play current recording**. For an older one, press **Open a saved recording...**
+Open the **Play** tab. The recording you just made is already loaded. Still recording? Press **Stop and load current
+recording**. For an older one, press **Open** at the bottom.
 
 <p align="center">
   <img src="handbook/play-empty.png" alt="Play, nothing loaded" width="300">
@@ -449,8 +456,14 @@ If the website's address had a private number in it, the file also has a `PORTAL
 > **Sending a recording to someone?** Use **Save**: it leaves the `.env` out. If you zip a recording's folder by
 > hand, delete `bot\.env` first.
 
-**Pick a speed** (Slow, Normal or Fast) and press **Play**. BDX opens the page or finds the program and does each
-step, lighting up each thing as it goes. Each step gets a green tick.
+**Pick a speed** (Slow, Normal or Fast) and press **Play**. BDX builds the bot's code from the recording as it is now, then
+runs it: it opens the page or finds the program and does each step. Each step gets a green tick. While a Windows program is
+played, BDX's window stops staying on top, so it can never cover what has to be clicked.
+
+**Recorded more since?** The button at the top lights up and says how much is new (**Load 2 new steps**). Press it to see
+them in the list, or just press **Play**: they are taken in and the code is built again.
+
+<p align="center"><img src="handbook/play-new-steps.png" alt="Play says that more was recorded" width="300"></p>
 
 <p align="center">
   <img src="handbook/play-running.png" alt="Playing" width="300">
@@ -458,14 +471,15 @@ step, lighting up each thing as it goes. Each step gets a green tick.
   <img src="handbook/play-done.png" alt="Finished" width="300">
 </p>
 
-**If something can't be found,** Play stops at that step, marks it red and says why. Nothing after it runs.
+**If something can't be found,** Play stops at that step, marks it red, says why and names the file and line. Nothing after it runs.
 
 <p align="center"><img src="handbook/play-failed.png" alt="A step that could not be done" width="300"></p>
 
-## 12. Build code: get a bot of your own
+## 12. Build: get a bot of your own
 
-In Play, press **Build code** (the flow map has the same button). BDX writes a complete bot in a `bot` folder next to
-your recording and makes the `.env` its values go in.
+Press **Build** in the bar at the bottom, in Record or in Play (the flow map has the same button). It makes the bot without
+playing it; Play makes it by itself. BDX writes a complete bot in a `bot` folder inside
+your recording's folder and makes the `.env` its values go in.
 
 <p align="center"><img src="handbook/code-built.png" alt="The bot was built" width="300"></p>
 
@@ -513,24 +527,22 @@ STEP2_ORDER_NUMBER=
 
 **To run the bot:** fill in the blanks in `.env`, save it, and run `python main.py`.
 
-**Build & play** builds the bot and runs it straight away with the values in its `.env`, so you can watch the bot's
-own code do the work. Each step lights up as the code reaches it. If something fails, BDX names the exact file and line.
-
 **Changed a file in the bot?** Build again and BDX keeps your version, writing its own new version beside it as
 `<file>.new` for you to compare.
 
 ## 13. Saving and sharing
 
-- **You never lose work.** BDX saves after every click, in its `autosave` folder: one folder per recording, plus a
-  readable text report.
-- **Save** saves the recording as one tidy project folder (by default in `Documents\BDX projects`), and can
-  make a zip to send.
+- **You never lose work.** BDX saves after every click, in its `autosave` folder: one folder per recording, with
+  its steps, its pictures, a readable report and its bot.
+- **Save** asks for a name and a description, and saves everything in one tidy folder: the recording, the pictures and the
+  bot's code. The place is already picked (`Documents\BDX\saved`); **Change...** picks another. It can make a zip to send.
+  Your values (`.env`) are never in it.
 - **Copy for AI** copies the whole recording in plain words, ready to paste into an AI chat and say "build me a bot
   from this". The copy button on a single capture copies just that one.
-- **Reopen a recording...** opens an earlier recording and keeps adding to it.
+- **Open** brings back an earlier recording: add to it, change it or play it. Pick the `recording.txt` in its folder.
 
 <p align="center">
-  <img src="handbook/save-folder.png" alt="Save as a project folder" width="300">
+  <img src="handbook/save-folder.png" alt="Save with a name and a description" width="300">
   &nbsp;
   <img src="handbook/save-done.png" alt="Saved" width="300">
 </p>
@@ -577,7 +589,9 @@ BDX was built for work where screens show private details. These promises hold e
 | What you see | What to do |
 |---|---|
 | BDX feels slow | Turn on light mode (the lightning button). |
+| "A package is missing" (source folder) | Run `Setup BDX.bat` again. `BDX.bat` tells you when the requirements changed. |
 | "Install the web pack" | Press **Install**, or run the command in `commands.txt`. With no internet, use the full download. |
+| Python "could not set up" (source folder) | `Setup BDX.bat` needs to write to `%LOCALAPPDATA%\BDX`. Or use `BDX.exe`, which needs no setup. |
 | The browser doesn't open | Make sure you typed an address and Edge is installed. Run `BDX.exe --check` to see what's missing. |
 | A capture has a **⚠** or **✕** | Press its ▸ to see what was saved and why. Usually a note, a different row rule, or a snip fixes it. |
 | Clicks in a program aren't recorded properly | The program may be running as administrator. Start BDX as administrator too. |
