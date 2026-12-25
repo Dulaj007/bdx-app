@@ -4,7 +4,7 @@
 
 <p align="center"><sub>Developed by <b>Yasitha Dulaj</b></sub></p>
 
-<p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
+<p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="docs/LIVE_TEST.md"><b>🎬 See it work</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
 
 ---
 
@@ -32,7 +32,7 @@ From those steps BDX can:
 
 ## Try it in two steps
 
-1. Download **`bdx-0.2.9-windows-full.zip`** (about 75 MB, everything inside) from the
+1. Download **`bdx-0.2.10-windows-full.zip`** (about 75 MB, everything inside) from the
    [latest release](https://github.com/Dulaj007/bdx-app/releases/latest) and unzip it anywhere: your Desktop, a
    USB stick, or a shared network folder.
 2. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
@@ -43,15 +43,15 @@ the first time.
 
 **You need:** Windows 10 or 11. For websites, Microsoft Edge (it comes with Windows).
 
-**Only recording programs?** The smaller `bdx-0.2.9-windows.zip` (32 MB) is enough; for websites, run the
+**Only recording programs?** The smaller `bdx-0.2.10-windows.zip` (32 MB) is enough; for websites, run the
 command in its `commands.txt` once, or let BDX install the web pack the first time you record a website.
 
 ## Which download?
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.9-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.9-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
+| **`bdx-0.2.10-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.10-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
 
 Both hold `commands.txt` (what to run to install the web pack) and `requirements.txt` (what it installs).
 
@@ -63,7 +63,8 @@ Both hold `commands.txt` (what to run to install the web pack) and `requirements
 | 🔍 **Check each capture** | A ⚠ on a capture a bot may not find again, with a count at the top, and a ▸ that shows what was saved and where you clicked. |
 | 🧩 **Steps and notes** | Group clicks into steps like *Sign in* and *Search*, and say what each one is for. |
 | ⏸️ **Pause and wait** | Pause with Ctrl+Alt+P, add a wait with Ctrl+Alt+W. |
-| 📋 **Tables** | A click in a row becomes "the row where *Order #* is ...". Ctrl+C on a table keeps its headings and row count. |
+| 📋 **Tables** | A click in a row becomes "the row where *Order #* is ...", in websites, new programs and older ones. The bot finds that row again when the list has changed. |
+| 🗂️ **Tabs and windows** | Work in several browser tabs, menus and pop-up windows is recorded in order, and played in the same ones. |
 | ✂️ **Snip** | While recording, find a button by its picture, its words, a colour, or a place beside a label. |
 | 💧 **Blur** | The windows behind BDX show through on Windows 11. One button turns it and all motion off; on slow computers and remote desktops it starts off. |
 | 🗺️ **Flow map** | Drag cards into order, skip one, add branches, see each screen. |
@@ -74,6 +75,14 @@ Both hold `commands.txt` (what to run to install the web pack) and `requirements
 <p align="center"><img src="docs/handbook/map-branch-saved.png" alt="The flow map with a branch" width="700"></p>
 
 Every feature is explained step by step, with pictures, in the **[handbook](docs/HANDBOOK.md)**.
+
+## See it work
+
+Before each release, a script with a real mouse and keyboard uses the finished `BDX.exe` on a clean Windows computer: it
+records a job on a website and one in a Windows program, plays both back, changes things on purpose, and builds and runs the
+bot. **[See the whole test, with pictures](docs/LIVE_TEST.md)**: what BDX does, what the test found, and what it does not cover.
+
+<p align="center"><a href="docs/LIVE_TEST.md"><img src="docs/live/web_recorded.png" alt="BDX beside a website, with the whole job recorded" width="700"></a></p>
 
 ## Your privacy
 

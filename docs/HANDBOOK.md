@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.9 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.10 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.9-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.9-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.10-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.10-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.9-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.9-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.10-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.10-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -99,18 +99,18 @@ From top to bottom:
 
 | Part | What it does |
 |---|---|
+| **Name, 🗑** | The recording's name (*Recording 1*, *Recording 2*... until you click it and type your own), and the bin that deletes the whole recording. |
 | **?** | Guided tours. Pick any one to see it again. |
 | **Drop** | The blur: the windows behind BDX show through ([section 15](#15-window-options)). |
 | **Pin** | Keeps BDX on top of other windows, so it never hides behind your work. |
+| **The round button** | Starts and stops recording. It blinks slowly while recording, with the time beside it. The small button on it pauses. |
 | **Web / Desktop** | What you're recording: a website or a Windows program. |
 | **Steps / Free** | Steps puts clicks into named steps. Free keeps one simple list. |
 | **Address or program box** | The website's address, or the program's `.exe` file. |
-| **The round button** | Starts and stops recording. It blinks slowly while recording, with the time beside it. |
-| **Name, 🗑** | The recording's name (*Recording 1*, *Recording 2*... until you type your own), and the bin that deletes the whole recording. |
-| **Step 1 ▾, +** | Pick the current step, start a new one. |
 | **Snip card** | Shows while recording: find something by how it looks ([section 9](#9-snip-when-bdx-cant-read-something)). |
 | **Captured** | Everything recorded so far, newest at the bottom, with how many there are. |
 | **⚠ and a number** | How many captures are weak. Press it to see why. |
+| **Step 1 ▾, +** | The step new captures go into, and the button that starts the next one. |
 | **Copy icon** | Copies every step in plain words, for an AI chat or a message. |
 | **Report icon** | Shows after a play: what was done, what failed and why. |
 | **Auto-saved** | When it was last saved, and where. Click it to open the folder. |
@@ -153,7 +153,7 @@ the status. Now the list has two groups, one per step.
 <p align="center"><img src="handbook/record-two-steps.png" alt="Two steps recorded" width="300"></p>
 
 **Step 5: press the round button again to stop.** BDX asks for a name, a description and where to save it. Not now? Your
-recording is already kept (BDX saves after every click), and the line above the bottom bar shows where.
+recording is already kept (BDX saves after every click), and the line under the bottom bar shows where.
 
 **What to do next:**
 - **Play** it to check it works ([section 11](#11-play-watch-bdx-do-the-work)).
@@ -262,7 +262,8 @@ You don't need to do anything special for these. BDX records them as they happen
 - scrolling, once it stops;
 - pointing at a menu that opens without a click;
 - drag and drop (what was dragged, and where it was dropped);
-- pop-ups, new tabs, browser questions ("Are you sure?" is answered yes), downloads (only the file type);
+- pop-ups, browser questions ("Are you sure?" is answered yes), downloads (only the file type);
+- new tabs: each capture remembers the tab it was made in, and Play goes back and forth between them the same way;
 - what each click opened: a menu, a list, a dialog or a new window.
 
 ### What was captured? The ▸ and the ⚠
@@ -301,7 +302,8 @@ the row's contents:
 </p>
 
 Change the rule from the drop-down under the capture. When Play runs, it asks for the order number and finds that row
-even if the list has changed. If no row matches, or several do, Play stops rather than guess.
+even if the list has changed. If no row matches, or several do, Play stops rather than guess. Steps on two different
+rows ask for two values. In a cell with several buttons, BDX remembers which one you pressed.
 
 **A table BDX can't see into?** Some programs draw their own grids, and a click there tells BDX nothing about rows or
 columns (the capture says so). Select the table and press **Ctrl+C** while recording. BDX reads the copy, keeps only
@@ -343,6 +345,9 @@ There are six ways to find something:
   <img src="handbook/snip-region.png" alt="Mark where to look" width="420">
 </p>
 <p align="center"><img src="handbook/snip-panel.png" alt="Name it and save" width="720"></p>
+
+**Then press it yourself**, so the job goes on. That press is the snip you just made: BDX does not write it down a second
+time. (A snip that only checks or waits is not a press, so what you click after it is a step as usual.)
 
 Before a picture is kept, Windows' own text reader reads it and BDX checks nothing private is in it. You also tick a
 box to say you looked at it yourself. The picture is saved small, never as a whole screen.
