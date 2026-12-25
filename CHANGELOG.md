@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.2.10 - 2026-12-25
+
+- **A better window.** The recording's name is on top: click it to change it. One card records, with the round button first.
+  The step list sits beside the captures it is about, and the card turns red while recording and amber while paused.
+- **Tried from start to end, with a real mouse.** The whole app now works through a made-up website and a made-up program
+  on a clean computer before a release. The next points are what that test and a review of the code found.
+- **Open works again.** The button did nothing since 0.2.8, and neither did picking a web pack from a file. An opened
+  recording also brings its address or program back, so you can go on recording at once. A press that fails now says so,
+  always.
+- **Tables in older Windows programs.** Many programs draw a table that tells other programs nothing about its rows. BDX
+  reads those too now, and finds a row by its value when the rows have moved.
+- **The right item of a drop-down menu.** Some menus answer for all their items at once, so the wrong one was pressed. The
+  item itself is recorded now.
+- **A drag inside one area** goes from where you picked it up to where you let go, not from the middle to the middle.
+- **Work in more than one tab** is recorded and played in the same tabs. Edge's own list of downloads is not a tab.
+- **Two rows of a table ask for two values**, and a cell with several buttons remembers which one you pressed.
+- **What opened or closed is listed once**, right after the click that did it, however quick your next click is.
+- **Quick clicks in a program are kept**, also on a slow computer. BDX notes each click at once and reads it in its own
+  turn. The first click of a recording is read five times faster, and an item of a menu that closed already keeps its name.
+- **The snip tool always covers the whole screen.** Sometimes it stayed small, and what you marked was somewhere else.
+- **Pressing what you just snipped** is the snip itself. It is not written down a second time.
+- **Typing right after a pause is recorded**, also when the cursor was in the box already.
+- **Menus that open when you point at them** are recorded on older pages too, by their own name.
+- **Easier to read.** On the map a step's title is no longer hidden behind a screen, and a program's area with no name is
+  called "Dock", not "pnlDock".
+- **Clear reasons.** When a bot stops, it says that a button is hidden, greyed out or covered, and which step it was. A date
+  or a time that a box does not take stops the bot with a hint.
+- **The last click is not lost.** A bot waits for what its last click sent before it closes the browser.
+
 ## 0.2.9 - 2026-12-25
 
 - **One window.** The Record and Play switch is gone. Play is a button in the bar at the bottom: Open, Map, Build, Play,
