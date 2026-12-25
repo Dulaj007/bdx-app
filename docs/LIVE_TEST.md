@@ -12,7 +12,7 @@ The pictures are of that computer's screen, taken while it ran.
 
 | Part | What was tried | Checks |
 |---|---|---:|
-| [Opening](#opening-bdx-for-the-first-time) | The first start, the tour, every button of the window | 13 |
+| [Opening](#opening-bdx-for-the-first-time) | The first start, the tour, the buttons at the top, and what each choice shows | 13 |
 | [A website](#recording-a-job-on-a-website) | Recording, looking at the steps, playing, playing when things changed | 25 |
 | [Map, bot and folder](#the-flow-map) | The flow map, the bot's code, saving, opening, deleting, a free recording | 16 |
 | [A Windows program](#recording-a-job-in-a-windows-program) | Menus, windows, tables, shortcuts and dragging | 7 |
@@ -67,7 +67,7 @@ computer, and only the bot reads them.
 <p align="center"><img src="live/web_values.png" alt="What goes in each box is typed in Notepad, once. BDX only shows what is still blank." width="860"><br><sub>What goes in each box is typed in Notepad, once. BDX only shows what is still blank.</sub></p>
 
 BDX then gets out of the way. A very small player shows the step, with stop, start again and a speed bar. It keeps itself out
-of screen pictures, so a bot that looks at the screen never sees it.
+of screen pictures, so a bot that looks at the screen never sees it. (This picture was taken from inside the player.)
 
 <p align="center"><img src="live/web_player.png" alt="The small player while a bot works" width="380"></p>
 
