@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.13 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.13 · Developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
 
 ---
 
@@ -659,4 +659,4 @@ BDX was built for work where screens show private details. These promises hold e
 
 ---
 
-<p align="center"><sub>BDX · Browser &amp; Desktop eXtractor · developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center"><sub>BDX · Browser &amp; Desktop eXtractor · developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
