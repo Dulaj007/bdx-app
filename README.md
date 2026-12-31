@@ -32,7 +32,7 @@ From those steps BDX can:
 
 ## Try it in two steps
 
-1. Download **`bdx-0.2.12-windows-full.zip`** (about 75 MB, everything inside) from the
+1. Download **`bdx-0.2.13-windows-full.zip`** (about 75 MB, everything inside) from the
    [latest release](https://github.com/Dulaj007/bdx-app/releases/latest) and unzip it anywhere: your Desktop, a
    USB stick, or a shared network folder.
 2. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
@@ -43,15 +43,15 @@ the first time.
 
 **You need:** Windows 10 or 11. For websites, Microsoft Edge (it comes with Windows).
 
-**Only recording programs?** The smaller `bdx-0.2.12-windows.zip` (32 MB) is enough; for websites, run the
+**Only recording programs?** The smaller `bdx-0.2.13-windows.zip` (32 MB) is enough; for websites, run the
 command in its `commands.txt` once, or let BDX install the web pack the first time you record a website.
 
 ## Which download?
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.12-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.12-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
+| **`bdx-0.2.13-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.13-windows.zip` | 32 MB | Windows programs; websites after one command | the web pack: run the command in `commands.txt` |
 
 Both hold `commands.txt` (what to run to install the web pack) and `requirements.txt` (what it installs).
 
@@ -65,10 +65,10 @@ Both hold `commands.txt` (what to run to install the web pack) and `requirements
 | ⏸️ **Pause and wait** | Pause with Ctrl+Alt+P, add a wait with Ctrl+Alt+W. |
 | 📋 **Tables** | A click in a row becomes "the row where *Order #* is ...", in websites, new programs and older ones. The bot finds that row again when the list has changed. |
 | 🗂️ **Tabs and windows** | Work in several browser tabs, menus and pop-up windows is recorded in order, and played in the same ones. |
-| ✂️ **Snip** | While recording, find a button by its picture, its words, a colour, or a place beside a label. |
+| 🖼️ **Click, and six image ways** | Click is on by itself. For what a click can't read: find it by its picture, its words, a place beside a label, the right screen, a change or a colour. Each way explains itself. |
 | 💧 **Blur** | The windows behind BDX show through on Windows 11. One button turns it and all motion off; on slow computers and remote desktops it starts off. |
 | 🗺️ **Flow map** | Drag cards into order, skip one, add branches, and see each screen drawn on its card with the spot that was detected. |
-| ▶️ **Play** | One button. BDX hides and a very small player shows each step, with stop, start again and a speed bar. Afterwards a report says what was done, what failed and why. |
+| ▶️ **Play** | One button. BDX hides and a small player shows what is being done, one bar for each step, with stop, start again and the speed. Afterwards a report says what was done, what failed and why. |
 | 🤖 **Build** | A complete Python bot. **Play** builds it by itself and runs its own code, so what you watch is what you get. |
 | 📁 **Save and share** | Autosave, project folders and zips, and one icon that copies every step for an AI chat. |
 

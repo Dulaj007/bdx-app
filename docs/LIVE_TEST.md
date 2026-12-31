@@ -1,4 +1,4 @@
-# BDX 0.2.12, tried from start to end
+# BDX 0.2.13, tried from start to end
 
 This page shows what BDX does by using all of it, once, for real. It is a test and a tour at the same time.
 
@@ -8,7 +8,7 @@ it opened BDX for the first time, recorded a job on a website and one in a Windo
 things on purpose, built the bot, saved it and opened it again. After every step it checked that the right thing had happened.
 The pictures are of that computer's screen, taken while it ran.
 
-**77 checks, all passed.** The website, the program, the names and the numbers in the pictures are made up for this test.
+**78 checks, all passed.** The website, the program, the names and the numbers in the pictures are made up for this test.
 
 | Part | What was tried | Checks |
 |---|---|---:|
@@ -16,7 +16,7 @@ The pictures are of that computer's screen, taken while it ran.
 | [A website](#recording-a-job-on-a-website) | Recording, looking at the steps, playing, playing when things changed | 25 |
 | [Map, bot and folder](#the-flow-map) | The flow map, the bot's code, saving, opening, deleting, a free recording | 18 |
 | [A Windows program](#recording-a-job-in-a-windows-program) | Menus, windows, tables, shortcuts and dragging | 7 |
-| [Pictures](#finding-things-by-how-they-look) | The six ways to find something by how it looks | 14 |
+| [Pictures](#finding-things-by-how-they-look) | The six ways to find something by how it looks | 15 |
 
 ---
 
@@ -185,14 +185,17 @@ The program is an ordinary order form with a menu, a second window, a table and 
 
 ## Finding things by how they look
 
-Some programs draw their own buttons and tell Windows nothing about them. **Snip** freezes the screen, and you mark what the
-bot should look for. There are six ways, and the test used all of them.
+**Click** is on by itself while you record. Some programs draw their own buttons and tell Windows nothing about them: for
+those there are six image ways. Pick one, press **Snip**, and mark what the bot should look for on the frozen screen. The
+test used all six.
+
+<table><tr><td align="center" valign="top" width="100%"><img src="live/ways.png" alt="Click is chosen by itself. The i button says how each way works." width="270"><br><sub>Click is chosen by itself. The i button says how each way works.</sub></td></tr></table>
 
 <p align="center"><img src="live/snip_region.png" alt="Picture: mark the button. The bot looks in the area around it first." width="860"><br><sub>Picture: mark the button. The bot looks in the area around it first.</sub></p>
 
 <p align="center"><img src="live/snip_words.png" alt="Words: BDX reads the area, and you pick the words to find." width="860"><br><sub>Words: BDX reads the area, and you pick the words to find.</sub></p>
 
-<p align="center"><img src="live/snip_anchor.png" alt="Anchor: something steady, and the place beside it." width="860"><br><sub>Anchor: something steady, and the place beside it.</sub></p>
+<p align="center"><img src="live/snip_anchor.png" alt="Beside: something steady, and the place next to it." width="860"><br><sub>Beside: something steady, and the place next to it.</sub></p>
 
 <p align="center"><img src="live/snip_colour.png" alt="Colour: is the light green?" width="860"><br><sub>Colour: is the light green?</sub></p>
 
@@ -200,12 +203,13 @@ You can keep a picture of the area too. It is checked, and you black out what no
 
 <p align="center"><img src="live/snip_blackout.png" alt="The driver's name is blacked out before the picture is kept." width="860"><br><sub>The driver's name is blacked out before the picture is kept.</sub></p>
 
-<p align="center"><img src="live/images_recorded.png" alt="All six in the list: a screen, a picture, a change, words, an anchor and a colour." width="860"><br><sub>All six in the list: a screen, a picture, a change, words, an anchor and a colour.</sub></p>
+<p align="center"><img src="live/images_recorded.png" alt="All six in the list: a screen, a picture, a change, words, a place beside a label, and a colour." width="860"><br><sub>All six in the list: a screen, a picture, a change, words, a place beside a label, and a colour.</sub></p>
 
 <details>
-<summary>The 14 checks of this part</summary>
+<summary>The 15 checks of this part</summary>
 
 - ✅ Browse puts the program's path in the box
+- ✅ Click is chosen by itself, and says how it knows what was clicked
 - ✅ Windows' text reader is there to read words on the screen
 - ✅ Screen: checks the right screen is showing
 - ✅ Picture: a button found by how it looks, with the area's picture blacked out first
@@ -227,7 +231,7 @@ You can keep a picture of the area too. It is checked, and you black out what no
 ## What this test found
 
 A test is only worth something if it finds what is wrong. The first time it ran, for 0.2.10, it found these. All of them were
-fixed in that version, and every check passes in 0.2.12:
+fixed in that version, and every check passes in 0.2.13:
 
 - **Open did nothing.** The button had stopped working in 0.2.8 and nobody was told. It opens files again, and a press that
   fails always says so now.
