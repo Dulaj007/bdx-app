@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.10 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.11 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.10-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.10-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.11-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.11-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.10-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.10-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.11-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.11-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -379,35 +379,50 @@ Image steps show up in the list like any other step:
 
 ## 10. The flow map
 
-Press **Map** to see your recording as cards on a 3D floor. Each step is a coloured area, and arrows show the order a
-bot will follow.
+Press **Map** to see your recording as cards, step by step. The arrows are the order a bot follows, and a light runs
+along them from the first card to the last. A long step goes on a next line, so everything stays large enough to read.
 
 <p align="center"><img src="handbook/map-opened.png" alt="The flow map" width="760"></p>
 
-**Moving around:** drag the floor to look around, scroll to zoom. **Top view** (or **T**) looks straight down like a
-diagram. **Fit** (or **F**) shows every card.
+**Moving around:** drag the floor to move, use the wheel to zoom, and drag with the right button to turn. The buttons are
+icons; point at one to see what it does.
 
-<p align="center"><img src="handbook/map-top-view.png" alt="Top view" width="760"></p>
+| Bar at the bottom | |
+|---|---|
+| **Fly through** | Travels along the flow card by card, branches included: a nice way to check it reads right. |
+| **Screens** | Stands a small drawing of each screen behind its cards. |
+| **Tilt** (**T**) | Looks at the map from the side, and back. |
+| **Show all** (**F**) | Brings every card into view. |
+| **−** and **+** | Zoom. |
+
+| At the top right | |
+|---|---|
+| **?** | A short tour. |
+| **Clock** | Puts every card back in the order you recorded. |
+| **Arrow back** | Undoes what you have not saved. |
+| **</>** | Builds the bot. |
+| **Save** | Keeps the flow. It lights up when there is something to save. |
+
+<p align="center"><img src="handbook/map-tilted.png" alt="The map tilted, with the screens standing behind their cards" width="760"></p>
 
 **Changing the flow**
 
 - **Move a card:** drag it.
-- **Join two cards:** drag from a card's dot to another card.
+- **Join two cards:** drag from a card's dot to the card that comes next.
 - **Remove an arrow:** click it.
-- **More options:** right-click a card to skip it (the bot won't do it) or move it to another step.
+- **Skip a card:** click it, then press the crossed circle in its panel (or **S**). A bot leaves it out.
+- **More:** right-click a card, for example to move it to another step.
 
 <p align="center"><img src="handbook/map-menu.png" alt="Right-click a card" width="760"></p>
 
 **Saving.** Changes are a draft until you press **Save** (or **Ctrl+S**). BDX checks the flow first. If a card is left
-hanging or the arrows go round in a circle, the problem cards turn red and a note says how to fix them.
+hanging or the arrows go round in a circle, those cards turn red and a note says how to fix them.
 
 <p align="center">
   <img src="handbook/map-problem.png" alt="A problem found before saving" width="420">
   &nbsp;
   <img src="handbook/map-saved.png" alt="Saved" width="420">
 </p>
-
-**Reset** throws away unsaved changes. **Recorded order** puts every card back the way you recorded it.
 
 ### Branches: "if this pops up, do that"
 
@@ -416,7 +431,8 @@ Real work has surprises, like a "Duplicate order" warning that only shows someti
 > After *Submit*, if the *Duplicate order* dialog **appears** within **5** seconds, click *Close*. Do this at most
 > **3** times, then carry on.
 
-Click a card, press **Add a branch**, and fill in the sentence. Branches show as amber dashed arrows.
+Drag the amber dot under a card to the card the bot should go to (or click the card and press the branch icon), then fill
+in the sentence. Branches show as amber dashed arrows.
 
 <p align="center">
   <img src="handbook/map-branch.png" alt="Adding a branch" width="420">
@@ -426,16 +442,14 @@ Click a card, press **Add a branch**, and fill in the sentence. Branches show as
 
 ### Screens
 
-Press **Screens** to stand a small drawing of each screen behind its cards. Click a card to see its screen with the
-thing it touched lit up. For a table row, the side panel is also where you change how the row is found.
+Click a card to see a drawing of its screen, with the thing it touched lit up. For a table row, this is also where you
+change how the row is found.
 
 <p align="center">
   <img src="handbook/map-screen.png" alt="A card's screen" width="420">
   &nbsp;
   <img src="handbook/map-row-rule.png" alt="Changing a row rule on the map" width="420">
 </p>
-
-**Fly through** travels along the flow card by card, detours included: a nice way to check it reads right.
 
 Play, the saved folder and the built bot all follow the saved map.
 
@@ -577,7 +591,7 @@ BDX was built for work where screens show private details. These promises hold e
 ## 15. Window options
 
 - **Blur** (the drop button): on Windows 11 the windows behind BDX show through, softly blurred. Off means solid, no
-  motion, and a flow map that opens flat. BDX turns it off by itself on remote desktops, virtual machines and computers
+  motion, and a flow map that stands still. BDX turns it off by itself on remote desktops, virtual machines and computers
   with few processor cores. Press the button to choose yourself; BDX remembers.
 - **Pin** keeps BDX above every other window.
 - **A short screen?** The list gets shorter; nothing else is squashed.
@@ -590,8 +604,8 @@ BDX was built for work where screens show private details. These promises hold e
 | **Ctrl+Alt+W** | Record a wait step for what's under the mouse | Anywhere, while recording |
 | **Ctrl+Alt+S** | Open the Snip tool | Anywhere, while recording |
 | **Ctrl+S** | Save the flow | Flow map |
-| **T** | Top view | Flow map |
-| **F** | Fit every card | Flow map |
+| **T** | Tilt the map, and back | Flow map |
+| **F** | Show every card | Flow map |
 
 ## 17. When something goes wrong
 

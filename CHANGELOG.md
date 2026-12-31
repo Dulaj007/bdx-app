@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.11 - 2026-12-31
+
+- **The flow map looks like the main window.** Same colours, same buttons, same calm. It opens from straight above, step
+  by step, with clear names and arrows that never cross a card.
+- **A long recording stays readable.** A step with many cards goes on a next line, so the whole flow is much larger when the
+  window shows all of it.
+- **Icons instead of words.** The map's buttons are icons with a short tip: what you do with the flow is at the top right,
+  how you look at it is in a small bar at the bottom. The strip of instructions is gone.
+- **A light runs along the flow**, from the first card to the last, so the order is easy to follow. It stops in light mode
+  and when Windows is set to show fewer animations.
+- **The side panel does more.** Click a card to see its screen, skip it, unlink it, or give it a branch.
+- **Tilt** (**T**) shows the map from the side, and **Screens** stands a drawing of each screen behind its cards.
+- **Lighter to draw.** A map with many cards moves smoothly on a computer without a graphics card, and **Fly through** no
+  longer shows an empty floor between two cards there.
+
 ## 0.2.10 - 2026-12-25
 
 - **A better window.** The recording's name is on top: click it to change it. One card records, with the round button first.
