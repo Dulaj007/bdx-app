@@ -4,7 +4,7 @@
 
 <p align="center"><sub>Developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
 
-<p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="docs/LIVE_TEST.md"><b>🎬 See it work</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
+<p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="https://dulaj007.github.io/bdx-site/"><b>🌐 Website</b></a> · <a href="https://dulaj007.github.io/bdx-site/documentation/"><b>▶ Every button, with demos</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="docs/LIVE_TEST.md"><b>🎬 See it work</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
 
 ---
 
