@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.13 - 2026-12-31
+
+- **Click is there, and already chosen.** While you record, a card shows how things are captured. **Click** is on by itself,
+  with your shortcuts: nothing to press. The six other ways stand beside it, marked **Image based**.
+- **Every way explains itself.** A small drawing and one line say what it does. The **i** button says when to use it and how
+  it goes, step by step, and for Click how BDX knows what you clicked. *Anchor* is now called **Beside**.
+- **The snip window has the new look.** It asks for one thing at a time and shows which steps are left. What the bot does is
+  picked with icons, and what you rarely need is under **More options**.
+- **A better small player.** It shows what kind of step is being done and the name of the step, one small bar for each step
+  (green when it is done, red where it failed), the whole reason when something fails, and a **Report** button at the end.
+
 ## 0.2.12 - 2026-12-31
 
 - **The screens are back on the map.** Where the flow comes to a new screen, the card shows a drawing of it again, in

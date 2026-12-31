@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.12 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.13 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -19,7 +19,7 @@ You don't need to know anything about code.
 6. [Steps: keeping the work in order](#6-steps-keeping-the-work-in-order)
 7. [Extra tools while you record](#7-extra-tools-while-you-record)
 8. [Tables and lists](#8-tables-and-lists)
-9. [Snip: when BDX can't read something](#9-snip-when-bdx-cant-read-something)
+9. [Ways to capture: Click and the image ways](#9-ways-to-capture-click-and-the-image-ways)
 10. [The flow map](#10-the-flow-map)
 11. [Play: watch BDX do the work](#11-play-watch-bdx-do-the-work)
 12. [Build: get a bot of your own](#12-build-get-a-bot-of-your-own)
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.12-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.12-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.13-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.13-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.12-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.12-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.13-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.13-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -107,7 +107,7 @@ From top to bottom:
 | **Web / Desktop** | What you're recording: a website or a Windows program. |
 | **Steps / Free** | Steps puts clicks into named steps. Free keeps one simple list. |
 | **Address or program box** | The website's address, or the program's `.exe` file. |
-| **Snip card** | Shows while recording: find something by how it looks ([section 9](#9-snip-when-bdx-cant-read-something)). |
+| **Click, Picture, Words...** | Shows while recording: how things are captured ([section 9](#9-ways-to-capture-click-and-the-image-ways)). **Click** is on by itself. |
 | **Captured** | Everything recorded so far, newest at the bottom, with how many there are. |
 | **⚠ and a number** | How many captures are weak. Press it to see why. |
 | **Step 1 ▾, +** | The step new captures go into, and the button that starts the next one. |
@@ -274,7 +274,7 @@ Most captures need nothing from you: what BDX saved matches exactly that thing. 
 | Sign | Means |
 |---|---|
 | **⚠** amber | Weak. Several things matched, or it couldn't be checked. Capture it again, or add a note saying which one. |
-| **⚠** red | Nothing named it; only its place on the screen is known. Try reaching it with Tab, or snip it. |
+| **⚠** red | Nothing named it; only its place on the screen is known. Try reaching it with Tab, or use an image way ([section 9](#9-ways-to-capture-click-and-the-image-ways)). |
 
 Press the **▸** (or the sign) to open the capture right there in the list. It shows:
 
@@ -312,34 +312,59 @@ columns (the capture says so). Select the table and press **Ctrl+C** while recor
 the column headings and the number of rows, and lets the rest go: no cell is ever kept. If the copy holds no table,
 snip it instead (section 9).
 
-## 9. Snip: when BDX can't read something
+## 9. Ways to capture: Click and the image ways
 
-Some screens tell BDX nothing about their buttons: remote desktops, old programs, games, pictures of buttons. For those,
-you show BDX what to look for by **snipping** it, in the middle of a web or desktop recording, without stopping.
+While you record, a card shows the ways BDX can capture something. Press the **i** beside a way to read when to use it and
+how it goes, step by step.
 
-While you record, the **Snip card** sits under the step picker. Pick a way, then press **Snip** (or **Ctrl+Alt+S**).
-BDX hides itself and freezes the screen, so you can mark things calmly. The snip goes into the current step like any
-other capture, and Play finds it on the screen, in web recordings too.
+<p align="center">
+  <img src="handbook/record-ways.png" alt="Click is chosen by itself while recording" width="300">
+  &nbsp;
+  <img src="handbook/record-ways-info.png" alt="The i button explains a way, step by step" width="300">
+</p>
 
-<p align="center"><img src="handbook/record-snip.png" alt="The Snip card while recording" width="300"></p>
+### Click: always on
 
-There are six ways to find something:
+**Click** is chosen from the start and there is nothing to press. Work as usual: BDX captures every click, double-click,
+right-click, drag, list, tick, menu and new window. The keyboard works too: shortcuts like Ctrl+S or F2, and moving with
+Tab. What you type is never captured, only which box it went in.
 
-| Way | Use it for | Example |
+For each click BDX tries these in order and keeps the surest:
+
+1. **Its name:** the name the page or program gave that button or box.
+2. **Its words:** what is written on it, or the label beside it.
+3. **Where it belongs:** its row in a table, its tab, its window.
+4. **Its place on the screen:** only when nothing else works. The capture gets a **⚠**: use one of the image ways instead.
+
+### The image ways: when a click can't read it
+
+Some screens tell BDX nothing about their buttons: remote desktops, old programs, pictures of buttons. For those, you show
+BDX what to look for. All six image ways find a thing by how the screen looks:
+
+| Way | What it does | Use it when |
 |---|---|---|
-| **Picture** | A button or icon | The orange *Save* button |
-| **Words** | Text on the screen | Find "Member ID", then click beside it |
-| **Anchor** | A place next to something steady | The empty box to the right of the "Member ID" label |
-| **Screen** | Checking the right screen is showing | "Is this the order screen?" |
-| **Change** | Waiting for an area to change, or stop changing | Wait until the progress bar stops moving |
-| **Colour** | A status light | Wait until the light turns green |
+| **Picture** | Finds a button or an icon by how it looks | A click got a **⚠**, or the program draws its own buttons |
+| **Words** | Reads the screen, finds the words you choose and clicks them | The thing to click is only text, like a menu or a link |
+| **Beside** | Finds a label, then works in the place next to it | A box has no name of its own, but always has the same label beside it |
+| **Screen** | Checks that the right screen is open before going on | The next step must never happen on the wrong screen |
+| **Change** | Waits until a part of the screen changes, or stops changing | A result takes a while, or a spinner has to finish |
+| **Colour** | Checks for a colour, like a green light that means ready | A status is shown only by its colour |
 
-**How a snip works (Picture, as an example):**
+Pick a way, then press **Snip** (or **Ctrl+Alt+S**). BDX hides itself and freezes the screen, so you can mark things
+calmly. The snip goes into the current step like any other capture, Play finds it on the screen, in web recordings too,
+and the card goes back to **Click**. Your clicks are captured all the time, whichever way is chosen.
+
+<p align="center"><img src="handbook/record-snip.png" alt="An image way chosen, with its Snip button" width="300"></p>
+
+**How a snip works (Picture, as an example).** The bar at the top asks for one thing at a time:
 
 1. **Click the window** the button is in. BDX remembers the window, not the whole screen.
 2. **Draw a tight box** around the button. Keep it small and unique.
 3. **Click where to press** inside it.
-4. **Name it** ("Save button"), pick what the bot does (click, double-click, right-click or type), and save.
+4. **Say what the bot does** (click, double-click, right-click or type), **name it** ("Save button"), and save.
+
+A wrong mark? The arrow in the bar, or **Backspace**, takes it back. **More options** holds what you rarely need: how alike
+it must be, a comment, and a picture of the area.
 
 <p align="center">
   <img src="handbook/snip-window.png" alt="Pick the window" width="420">
@@ -355,12 +380,12 @@ Before a picture is kept, Windows' own text reader reads it and BDX checks nothi
 box to say you looked at it yourself. The picture is saved small, never as a whole screen.
 
 **Keeping a picture of the area too (optional).** The small picture is what the bot looks for. If you want whoever reads
-the recording later to see *where* it is, tick **Also keep a picture of the area it looks in**. Save becomes **Next:
-black out** and opens a small editor showing that area:
+the recording later to see *where* it is, open **More options** and tick **Also keep a picture of the area around it**.
+Save becomes **Next: black out** and opens a small editor showing that area:
 
 - Lines BDX reads as personal (a name, a number, a date) are already blacked out.
-- Drag to add a black box. Click a box to take it away. **Undo** (Ctrl+Z) and **Clear all** help.
-- Tick **I looked: every personal detail is blacked out**, then **Save both**.
+- Drag to add a black box. Click a box to take it away. The arrow (**Ctrl+Z**) takes back the last one, the bin all of them.
+- Tick **I looked: every personal detail is black**, then **Save both**.
 
 BDX blacks out your boxes itself, on the frozen screen, and reads the result again. If it can still read anything that
 looks personal, it blacks that out too, outlines it in red and asks you to look again. Nothing is saved until the area
@@ -478,11 +503,12 @@ stays in the corner:
 
 | Part | What it does |
 |---|---|
-| **The line at the top** | The step being done, and how many are done. Drag it to move the player. |
+| **The top** | What is being done, how many steps are done, and the name of the step. Drag it to move the player. |
+| **The bars** | One for each step: green when it is done, red where it failed. |
 | **■** | Stops. After that it is **▶**: play again. |
 | **↻** | Starts again from the first step. |
-| **The bar** | The speed, from a quarter to four times. It works while it plays, and BDX remembers it. |
-| **The report icon** | Shows when it has ended: opens the report. |
+| **Speed** | From a quarter to four times. It works while it plays, and BDX remembers it. |
+| **Report** | Shows when it has ended: every step, what failed and why. |
 | **×** | Back to BDX's window. It stops the playing if it is still going. |
 
 The player never takes a click meant for your program: the bot moves it to the other end of the screen first, and it is
