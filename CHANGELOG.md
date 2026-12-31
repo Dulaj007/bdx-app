@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.12 - 2026-12-31
+
+- **The screens are back on the map.** Where the flow comes to a new screen, the card shows a drawing of it again, in
+  colour, with the spot that was detected lit in amber. The **Screens** button hides them.
+- **A weak capture always shows where it was.** Its screen stands on its card, also when the card before it was on the same
+  screen. When nothing in a window could be read, you see the window itself and the place in it.
+- **The same drawing in the list.** Open a capture with **▸** or **⚠** and see its screen with the spot, while you can still
+  record it again.
+- **The map says why a card is weak**, in one line in its side panel, and it opens in a larger window.
+- **No screen is lost after a pause.** What you recorded on a web page after a pause on it, or in a second recording of a page
+  that stayed open, was kept without its screen.
+
 ## 0.2.11 - 2026-12-31
 
 - **The flow map looks like the main window.** Same colours, same buttons, same calm. It opens from straight above, step

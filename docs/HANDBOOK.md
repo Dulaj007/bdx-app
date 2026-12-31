@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.11 · Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.12 · Developed by <b>Yasitha Dulaj</b></sub></p>
 
 ---
 
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.11-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.11-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.12-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.12-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.11-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.11-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.12-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.12-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -278,6 +278,8 @@ Most captures need nothing from you: what BDX saved matches exactly that thing. 
 
 Press the **▸** (or the sign) to open the capture right there in the list. It shows:
 
+- **a drawing of its screen**, with the spot BDX detected lit in amber (a drawing of the controls, never a picture of the
+  screen);
 - **how it was found** (UI Automation, win32, a page selector, a picture, or only a point);
 - **around it**: the window, then each control it sits in, down to the one you clicked;
 - **where you clicked** and the element's box on the screen;
@@ -380,7 +382,8 @@ Image steps show up in the list like any other step:
 ## 10. The flow map
 
 Press **Map** to see your recording as cards, step by step. The arrows are the order a bot follows, and a light runs
-along them from the first card to the last. A long step goes on a next line, so everything stays large enough to read.
+along them from the first card to the last. A long step goes on a next line, so everything stays large enough to read. Where
+the flow comes to a new screen, a drawing of it stands on the card, with the spot that was detected lit in amber.
 
 <p align="center"><img src="handbook/map-opened.png" alt="The flow map" width="760"></p>
 
@@ -390,7 +393,7 @@ icons; point at one to see what it does.
 | Bar at the bottom | |
 |---|---|
 | **Fly through** | Travels along the flow card by card, branches included: a nice way to check it reads right. |
-| **Screens** | Stands a small drawing of each screen behind its cards. |
+| **Screens** | Hides the drawings of the screens, and shows them again. |
 | **Tilt** (**T**) | Looks at the map from the side, and back. |
 | **Show all** (**F**) | Brings every card into view. |
 | **−** and **+** | Zoom. |
@@ -403,7 +406,7 @@ icons; point at one to see what it does.
 | **</>** | Builds the bot. |
 | **Save** | Keeps the flow. It lights up when there is something to save. |
 
-<p align="center"><img src="handbook/map-tilted.png" alt="The map tilted, with the screens standing behind their cards" width="760"></p>
+<p align="center"><img src="handbook/map-tilted.png" alt="The map tilted, with the screens standing on their cards" width="760"></p>
 
 **Changing the flow**
 
@@ -442,14 +445,20 @@ in the sentence. Branches show as amber dashed arrows.
 
 ### Screens
 
-Click a card to see a drawing of its screen, with the thing it touched lit up. For a table row, this is also where you
-change how the row is found.
+The drawing on a card shows the screen it was on: buttons blue, tables green, and the detected spot in amber. Click a card
+to see it larger. For a table row, this is also where you change how the row is found.
 
 <p align="center">
   <img src="handbook/map-screen.png" alt="A card's screen" width="420">
   &nbsp;
   <img src="handbook/map-row-rule.png" alt="Changing a row rule on the map" width="420">
 </p>
+
+A weak card (**⚠**) always has its screen, with an amber frame, so you can see at a glance where the click landed. If BDX
+could read nothing in the window, it draws the window itself and the place in it. The side panel says what is weak and
+what to do about it. On a map you arranged, a drawing only stands where it covers no other card; click the card to see it.
+
+<p align="center"><img src="handbook/map-weak.png" alt="A weak click: where on its window it was detected, and why it is weak" width="760"></p>
 
 Play, the saved folder and the built bot all follow the saved map.
 
