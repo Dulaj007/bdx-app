@@ -2,7 +2,7 @@
 
 <p align="center"><b>Browser &amp; Desktop eXtractor</b><br>Show BDX how a job is done once. Get the steps, a map of them, and a bot that does it again.</p>
 
-<p align="center"><sub>Developed by <b>Yasitha Dulaj</b></sub></p>
+<p align="center"><sub>Developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
 
 <p align="center"><a href="https://github.com/Dulaj007/bdx-app/releases/latest"><b>⬇ Download BDX</b></a> · <a href="docs/HANDBOOK.md"><b>📖 Handbook</b></a> · <a href="docs/LIVE_TEST.md"><b>🎬 See it work</b></a> · <a href="CHANGELOG.md"><b>What's new</b></a></p>
 
@@ -72,6 +72,20 @@ Both hold `commands.txt` (what to run to install the web pack) and `requirements
 | 🤖 **Build** | A complete Python bot. **Play** builds it by itself and runs its own code, so what you watch is what you get. |
 | 📁 **Save and share** | Autosave, project folders and zips, and one icon that copies every step for an AI chat. |
 
+Nothing can name a button? Pick an image way, press **Snip**, and mark it. BDX shows what the bot will look for before you save it:
+
+<p align="center">
+  <img src="docs/handbook/record-snip.png" alt="An image way chosen, with its Snip button" width="240">
+  &nbsp;
+  <img src="docs/handbook/snip-panel.png" alt="Snipping a picture: what the bot will look for, and what it does then" width="560">
+</p>
+
+While it plays, only this small player is on the screen:
+
+<p align="center"><img src="docs/handbook/player.png" alt="The small player: the step being done, stop, start again and the speed" width="380"></p>
+
+And the map shows the whole job at a glance:
+
 <p align="center"><img src="docs/handbook/map-weak.png" alt="The flow map: each new screen is drawn on its card, with the detected spot lit" width="760"></p>
 
 Every feature is explained step by step, with pictures, in the **[handbook](docs/HANDBOOK.md)**.
@@ -93,6 +107,19 @@ bot. **[See the whole test, with pictures](docs/LIVE_TEST.md)**: what BDX does, 
 - **No full screenshots** are kept: only pictures you snip, and only after they're checked.
 - Your **Windows user name is hidden** in every path BDX saves.
 
+## Where to find everything
+
+| | |
+|---|---|
+| **Downloads** | The [latest release](https://github.com/Dulaj007/bdx-app/releases/latest), and [every version before it](https://github.com/Dulaj007/bdx-app/releases) |
+| **How to use it** | The [handbook](docs/HANDBOOK.md), from the first recording to the built bot |
+| **Proof that it works** | The [live test](docs/LIVE_TEST.md), with pictures |
+| **What changed** | The [changelog](CHANGELOG.md) |
+| **Problems and ideas** | The [issues](https://github.com/Dulaj007/bdx-app/issues) |
+
+The source code of BDX is kept in a separate private repository. Each version is tested there first, and the same files
+are then published here.
+
 ## Questions and problems
 
 Found a bug or have an idea? [Open an issue](https://github.com/Dulaj007/bdx-app/issues). The handbook's
@@ -100,4 +127,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/Dulaj007/bdx-app
 
 ---
 
-<p align="center"><sub>BDX is developed by <b>Yasitha Dulaj</b>. This repository holds the downloads and the handbook.</sub></p>
+<p align="center"><sub>BDX is developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a>. This repository holds the downloads and the handbook.</sub></p>
