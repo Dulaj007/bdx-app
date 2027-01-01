@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.14 - 2027-01-01
+
+- **Loops on the map.** Record a job once, then say which part is done again: drag a line from a card back to an earlier one
+  and choose how many times. The sign-in is done once, the middle part again and again. The map shows the part on a violet
+  band, with the way back and a counter.
+- **Play goes round.** It uses the same values every round, so the `.env` stays as it was. The small player says which round
+  it is in, and so does the report when a step fails.
+- **The built code knows it is a loop.** `main.py` has a real `for`, with comments that say what repeats, which values belong
+  to one round, what a round reads, and where your own list goes. The saved recording and the text for an AI say the same.
+- **BDX looks ahead.** When the last card of a loop does not come back to the screen where the first one is done, the map
+  says so before you add it.
+- **Branches make sense now.** They are called **If something shows up**, and the dialog says what the bot does both ways:
+  when it shows up, and when it does not. One may lead back to the very first card, to sign in again.
+- **Removing a capture keeps the flow whole.** The arrows close over it, and a loop it ended is one card shorter.
+- **Documentation is one click away.** The book button at the top opens it in your browser, with a demo of every button.
+  The name at the bottom opens the author's page.
+- **Copying is quiet.** In BDX.exe, copying no longer shows a black window for a moment.
+- **Windows open whole on a slow computer.** When BDX was busy, the map could open without its colours or not react at all.
+
 ## 0.2.13 - 2026-12-31
 
 - **Click is there, and already chosen.** While you record, a card shows how things are captured. **Click** is on by itself,
