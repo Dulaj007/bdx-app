@@ -2,7 +2,7 @@
 
 <h1 align="center">The BDX Handbook</h1>
 
-<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.13 · Developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
+<p align="center">Everything BDX does, explained simply, with pictures and examples.<br><sub>Version 0.2.14 · Developed by <a href="https://ydulaj.com"><b>Yasitha Dulaj</b></a></sub></p>
 
 ---
 
@@ -42,7 +42,7 @@ When you're done, BDX can:
 | | What you get |
 |---|---|
 | ▶️ **Play** | BDX does the job again by itself while you watch, then gives you a report of every step. |
-| 🗺️ **Flow map** | Your steps as cards you can move around, with "if this pops up, do that" branches. |
+| 🗺️ **Flow map** | Your steps as cards you can move around. Do a part again in a **loop**, or say what to do if something shows up. |
 | 📁 **Project folder** | A neat folder with plain-word instructions a developer, or an AI chat, can turn into a bot. |
 | 🤖 **Build** | The bot itself: a small Python project that does the job on its own. |
 
@@ -57,11 +57,11 @@ When you're done, BDX can:
 
 | Download | Size | Records and plays | Needs |
 |---|---|---|---|
-| **`bdx-0.2.13-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
-| `bdx-0.2.13-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
+| **`bdx-0.2.14-windows-full.zip`** | 75 MB | Windows programs **and** websites | nothing |
+| `bdx-0.2.14-windows.zip` | 32 MB | Windows programs only (the desktop edition) | nothing; for websites, run the command in its `commands.txt` |
 
 
-1. Download **`bdx-0.2.13-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.13-windows.zip` (32 MB) is enough.
+1. Download **`bdx-0.2.14-windows-full.zip`** (about 75 MB, everything inside) from the [Releases page](https://github.com/Dulaj007/bdx-app/releases). Only recording programs? The smaller `bdx-0.2.14-windows.zip` (32 MB) is enough.
 2. Unzip it anywhere: your Desktop, a USB stick, or a shared network folder.
 3. Double-click **`BDX.exe`**. If Windows SmartScreen asks, choose *More info*, then *Run anyway*.
 
@@ -101,6 +101,7 @@ From top to bottom:
 |---|---|
 | **Name, 🗑** | The recording's name (*Recording 1*, *Recording 2*... until you click it and type your own), and the bin that deletes the whole recording. |
 | **?** | Guided tours. Pick any one to see it again. |
+| **Book** | The documentation, with a demo of every button. It opens in your browser. |
 | **Drop** | The blur: the windows behind BDX show through ([section 15](#15-window-options)). |
 | **Pin** | Keeps BDX on top of other windows, so it never hides behind your work. |
 | **The round button** | Starts and stops recording. It blinks slowly while recording, with the time beside it. The small button on it pauses. |
@@ -417,7 +418,7 @@ icons; point at one to see what it does.
 
 | Bar at the bottom | |
 |---|---|
-| **Fly through** | Travels along the flow card by card, branches included: a nice way to check it reads right. |
+| **Fly through** | Travels along the flow card by card, every way included: a nice way to check it reads right. |
 | **Screens** | Hides the drawings of the screens, and shows them again. |
 | **Tilt** (**T**) | Looks at the map from the side, and back. |
 | **Show all** (**F**) | Brings every card into view. |
@@ -436,7 +437,9 @@ icons; point at one to see what it does.
 **Changing the flow**
 
 - **Move a card:** drag it.
-- **Join two cards:** drag from a card's dot to the card that comes next.
+- **Join two cards:** drag from a card's blue dot to the card that comes next.
+- **Do a part again:** drag the blue dot back to an earlier card (see [Loops](#loops-do-a-part-again)).
+- **If something shows up:** drag the amber dot to the card to go to then (see [below](#if-something-shows-up)).
 - **Remove an arrow:** click it.
 - **Skip a card:** click it, then press the crossed circle in its panel (or **S**). A bot leaves it out.
 - **More:** right-click a card, for example to move it to another step.
@@ -452,21 +455,53 @@ hanging or the arrows go round in a circle, those cards turn red and a note says
   <img src="handbook/map-saved.png" alt="Saved" width="420">
 </p>
 
-### Branches: "if this pops up, do that"
+### Loops: do a part again
 
-Real work has surprises, like a "Duplicate order" warning that only shows sometimes. Add a **branch**:
+Most jobs do one part over and over: sign in **once**, then look up one order after another. Record that part once, and
+show the map where it begins and ends:
 
-> After *Submit*, if the *Duplicate order* dialog **appears** within **5** seconds, click *Close*. Do this at most
-> **3** times, then carry on.
-
-Drag the amber dot under a card to the card the bot should go to (or click the card and press the branch icon), then fill
-in the sentence. Branches show as amber dashed arrows.
+1. Drag the blue dot of the part's **last** card back to its **first** card. While you drag, the cards that would be done
+   again light up.
+2. Say **how many times**, and what each round is for if you like: *order*.
+3. Press **Add**, then **Save**.
 
 <p align="center">
-  <img src="handbook/map-branch.png" alt="Adding a branch" width="420">
+  <img src="handbook/map-loop-ask.png" alt="How many times, and what each round is for" width="420">
   &nbsp;
-  <img src="handbook/map-branch-saved.png" alt="A saved branch" width="420">
+  <img src="handbook/map-loop.png" alt="A loop on the map" width="420">
 </p>
+
+The cards in a loop lie on a violet band, with the way back drawn under them and how often it is done. Click that label to
+change the loop or remove it. You can also click a card and press **L**.
+
+- **Play uses the same values every round.** You fill in the `.env` once, as before. A loop of 3 is a good test: it shows
+  that the job finds its way back.
+- **End where you began.** The last card has to leave the screen where the first one needs it: press *Clear*, *Back* or
+  *New search* while you record. BDX tells you when the two screens differ.
+- **The built code is a real loop**, with comments that say what repeats, which values belong to one round, and where your
+  own list goes. See [Build](#12-build-get-a-bot-of-your-own).
+- A loop can't lie inside another one. A map can have up to ten, one after the other.
+
+### If something shows up
+
+Real work has surprises, like a "Duplicate order" warning that only shows sometimes. Drag the **amber** dot under a card to
+the card the bot should go to **when that happens**, then fill in the sentence:
+
+> After *Submit*, look for the *Duplicate order* dialog. If it **shows up** within **5** seconds, go to *Close*. Do this at
+> most **3** times.
+
+The box at the bottom says what the bot will do both ways: when it shows up, and when it does not (then it goes on as
+usual). On the map these are amber dashed arrows. One may also go back, even to the first card: *if the sign-in page shows
+up, sign in again*.
+
+<p align="center">
+  <img src="handbook/map-branch.png" alt="What to look for, where to go, and what happens either way" width="420">
+  &nbsp;
+  <img src="handbook/map-branch-saved.png" alt="The amber arrow on the map" width="420">
+</p>
+
+> **Loop or amber arrow?** A loop **always** goes back, a set number of times. An amber arrow is taken **only** when
+> something shows up (or does not).
 
 ### Screens
 
@@ -503,7 +538,7 @@ stays in the corner:
 
 | Part | What it does |
 |---|---|
-| **The top** | What is being done, how many steps are done, and the name of the step. Drag it to move the player. |
+| **The top** | What is being done, how many steps are done, which round of a loop it is in, and the name of the step. Drag it to move the player. |
 | **The bars** | One for each step: green when it is done, red where it failed. |
 | **■** | Stops. After that it is **▶**: play again. |
 | **↻** | Starts again from the first step. |
@@ -641,6 +676,9 @@ BDX was built for work where screens show private details. These promises hold e
 | **Ctrl+S** | Save the flow | Flow map |
 | **T** | Tilt the map, and back | Flow map |
 | **F** | Show every card | Flow map |
+| **S** | Skip the selected card, or keep it | Flow map |
+| **L** | Do a part again, from the selected card | Flow map |
+| **B** | If something shows up, after the selected card | Flow map |
 
 ## 17. When something goes wrong
 
@@ -653,6 +691,7 @@ BDX was built for work where screens show private details. These promises hold e
 | The browser doesn't open | Make sure you typed an address and Edge is installed. Run `BDX.exe --check` to see what's missing. |
 | A capture has a **⚠** | Press it to see what was saved and why. Usually a note, a different row rule, or a snip fixes it. |
 | Clicks in a program aren't recorded properly | The program may be running as administrator. Start BDX as administrator too. |
+| Play stops in the second round of a loop | The loop's last card doesn't come back to where its first one is done. End the loop with *Back*, *Clear* or *New search*. |
 | Play stops at a step | Open the report: it says why, and where in the code. The page may have changed; record that step again, or fix it on the map. |
 | A snip is refused | The picture may show private text, or this PC has no Windows text reader. Snip a tighter area. |
 | "Not reopened: ... open in another program" | A sync app or virus scanner has the file open. Wait a moment, then reopen. |

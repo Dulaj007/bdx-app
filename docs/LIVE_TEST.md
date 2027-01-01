@@ -1,4 +1,4 @@
-# BDX 0.2.13, tried from start to end
+# BDX 0.2.14, tried from start to end
 
 This page shows what BDX does by using all of it, once, for real. It is a test and a tour at the same time.
 
@@ -8,13 +8,13 @@ it opened BDX for the first time, recorded a job on a website and one in a Windo
 things on purpose, built the bot, saved it and opened it again. After every step it checked that the right thing had happened.
 The pictures are of that computer's screen, taken while it ran.
 
-**78 checks, all passed.** The website, the program, the names and the numbers in the pictures are made up for this test.
+**80 checks, all passed.** The website, the program, the names and the numbers in the pictures are made up for this test.
 
 | Part | What was tried | Checks |
 |---|---|---:|
 | [Opening](#opening-bdx-for-the-first-time) | The first start, the tour, the buttons at the top, and what each choice shows | 13 |
 | [A website](#recording-a-job-on-a-website) | Recording, looking at the steps, playing, playing when things changed | 25 |
-| [Map, bot and folder](#the-flow-map) | The flow map, the bot's code, saving, opening, deleting, a free recording | 18 |
+| [Map, bot and folder](#the-flow-map) | The flow map, the bot's code, saving, opening, deleting, a free recording | 20 |
 | [A Windows program](#recording-a-job-in-a-windows-program) | Menus, windows, tables, shortcuts and dragging | 7 |
 | [Pictures](#finding-things-by-how-they-look) | The six ways to find something by how it looks | 15 |
 
@@ -114,15 +114,24 @@ test made it harder:
 
 ## The flow map
 
-Every step is a card. Cards can be skipped, put in another order, or given a branch: *if this appears, go there instead*.
+Every step is a card. Cards can be skipped and put in another order. A part can be done again in a loop, and the bot can go
+somewhere else *if something shows up*.
 
 <p align="center"><img src="live/map_open.png" alt="The whole recording as a map: 22 cards in three steps, in the order the bot follows." width="860"><br><sub>The whole recording as a map: 22 cards in three steps, in the order the bot follows.</sub></p>
 
 <p align="center"><img src="live/map_screen.png" alt="Click a card to see its screen, drawn from what was recorded, with the detected spot lit." width="860"><br><sub>Click a card to see its screen, drawn from what was recorded, with the detected spot lit.</sub></p>
 
-<p align="center"><img src="live/map_menu.png" alt="Right-click a card to skip it, branch from it, or move it to another step." width="860"><br><sub>Right-click a card to skip it, branch from it, or move it to another step.</sub></p>
+<p align="center"><img src="live/map_menu.png" alt="Right-click a card to skip it, start a loop, say what to do if something shows up, or move it to another step." width="860"><br><sub>Right-click a card to skip it, start a loop, say what to do if something shows up, or move it to another step.</sub></p>
 
-<p align="center"><img src="live/map_branch.png" alt="A branch: what to look for, for how long, and where to go then." width="860"><br><sub>A branch: what to look for, for how long, and where to go then.</sub></p>
+<p align="center"><img src="live/map_loop_asks.png" alt="A line dragged back to an earlier card: which part is done again, and how many times." width="860"><br><sub>A line dragged back to an earlier card: which part is done again, and how many times.</sub></p>
+
+<p align="center"><img src="live/map_loop.png" alt="Saved: the part that repeats lies on a violet band, with the way back and the counter." width="860"><br><sub>Saved: the part that repeats lies on a violet band, with the way back and the counter.</sub></p>
+
+Played with that loop, the bot did the part twice with the same values, and the rest once. The small player says which round it is:
+
+<p align="center"><img src="live/web_player_round.png" alt="The small player in the second round of a loop" width="380"></p>
+
+<p align="center"><img src="live/map_branch.png" alt="If something shows up: what to look for, for how long, where to go then, and what happens when it does not." width="860"><br><sub>If something shows up: what to look for, for how long, where to go then, and what happens when it does not.</sub></p>
 
 <p align="center"><img src="live/map_fly.png" alt="Fly through: from card to card along the flow." width="860"><br><sub>Fly through: from card to card along the flow.</sub></p>
 
@@ -137,13 +146,15 @@ you want to send it. The file with your values is never in the `.zip`.
 <p align="center"><img src="live/free.png" alt="Free: one plain list, for when you do not need steps." width="860"><br><sub>Free: one plain list, for when you do not need steps.</sub></p>
 
 <details>
-<summary>The 18 checks of this part</summary>
+<summary>The 20 checks of this part</summary>
 
 - ✅ The map shows a card for every capture a bot does
 - ✅ With all of them in view, a card is still large enough to read
 - ✅ Each new screen is drawn on a card, with the detected spot on it
 - ✅ The changed flow is saved
 - ✅ One press puts the recorded order back
+- ✅ A line dragged back to an earlier card makes that part a loop
+- ✅ Played, the part in the loop is done twice with the same values, and the rest once
 - ✅ Build writes a Python project with one file per step
 - ✅ The bot runs on its own, without BDX, and does the same job
 - ✅ The bot's own test passes
@@ -231,7 +242,7 @@ You can keep a picture of the area too. It is checked, and you black out what no
 ## What this test found
 
 A test is only worth something if it finds what is wrong. The first time it ran, for 0.2.10, it found these. All of them were
-fixed in that version, and every check passes in 0.2.13:
+fixed in that version, and every check passes in 0.2.14:
 
 - **Open did nothing.** The button had stopped working in 0.2.8 and nobody was told. It opens files again, and a press that
   fails always says so now.
